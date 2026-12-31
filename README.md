@@ -12,7 +12,7 @@
 
 این پروژه منابع آزاد دنیا را مبنا می‌گیرد و درس‌هایی **فارسی، ساده، قابل اجرا روی لپ‌تاپ معمولی** و **هم‌راستا با سرفصل‌های دانشگاهی** می‌سازد.
 
-> 🎉 **اولین مسیر کامل شد:** [Git و GitHub](https://github.com/jozveh-ce/git-github)؛ ۱۵ درس با ۶۷ تصویر فارسی، ۷۶ پرسش با بررسی خودکار، ۴۵ تمرین عملی و [برگه‌ی تقلب قابل چاپ](https://github.com/jozveh-ce/git-github/tree/main/cheatsheet).
+> 🎉 **اولین مسیر کامل شد:** [Git و GitHub](https://github.com/jozveh-ce/git-github)؛ ۱۵ درس با ۶۷ تصویر فارسی، ۷۶ پرسش با بررسی خودکار، ۴۵ تمرین عملی و [برگه‌ی تقلب قابل چاپ](https://github.com/jozveh-ce/git-github/tree/main/cheatsheet). 🌐 [نسخه‌ی وب](https://jozveh-ce.github.io/git-github/)
 
 ## 🧱 ساختار
 

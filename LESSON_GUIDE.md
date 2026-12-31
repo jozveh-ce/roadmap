@@ -34,6 +34,8 @@
 
 قالب آماده: [templates/lesson-template.ipynb](templates/lesson-template.ipynb)
 
+هر مسیر یک **نسخه‌ی وب** هم روی GitHub Pages دارد که با هر push از روی همین نوت‌بوک‌ها ساخته می‌شود؛ چون نمایشگر نوت‌بوک GitHub از ایران همیشه در دسترس نیست. نمونه: سازنده‌ی [tools/build_site.py](https://github.com/jozveh-ce/git-github/blob/main/tools/build_site.py) و [workflow آن](https://github.com/jozveh-ce/git-github/blob/main/.github/workflows/pages.yml) در مسیر Git و GitHub.
+
 ## ۳. تصویرها و نمودارها
 
 - هر درس یک **بنر** دارد (شماره و عنوان درس، رنگ بخش، زمان، سطح و مرجع) و دست‌کم **۲ تا ۴ شکل آموزشی**.
