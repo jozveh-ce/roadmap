@@ -80,15 +80,22 @@
 
 ### ۰۳ · Data Structures & Algorithms (`dsa`)
 
-- **سرفصل‌ها:** تحلیل الگوریتم و نماد O · آرایه، لیست پیوندی، پشته و صف · درهم‌سازی · درخت، درخت جست‌وجوی دودویی و heap · گراف و پیمایش · مرتب‌سازی و جست‌وجو · بازگشت، تقسیم و غلبه، الگوریتم حریصانه و برنامه‌نویسی پویا · مقدمه‌ی NP-کامل
-- **معادل دانشگاهی:** ساختمان داده‌ها و الگوریتم‌ها · طراحی الگوریتم‌ها
+**[۴۴ درس در ۱۱ فصل](https://jozveh-ce.github.io/dsa/) · [Notebookها](https://github.com/jozveh-ce/dsa) · [تطبیق هر درس با CLRS](https://github.com/jozveh-ce/dsa/blob/main/SOURCES.md) · [برنامهٔ خودآموز](https://github.com/jozveh-ce/dsa/blob/main/STUDY.md)**
 
-| منبع | نوع | مجوز |
-|---|---|---|
-| [Open Data Structures](https://opendatastructures.org/) | کتاب، همراه کد پایتون | 🟢 CC BY |
-| [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/) (Jeff Erickson) | کتاب | 🟢 CC BY 4.0 |
-| Introduction to Algorithms (CLRS) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
-| [کوئرا](https://quera.org/) و [Codeforces](https://codeforces.com/) | تمرین | — |
+- **فصل‌های ۱ و ۲:** قرارداد مسئله، رشد هزینه، Invariant، Binary Search، Divide and Conquer، Recurrence، Quicksort و Quickselect.
+- **فصل‌های ۳ تا ۶:** Dynamic Array، Linked List، Stack، Queue، Hash Table، Heap، Sorting، BST، Rotation، AVL و Red-Black، B-Tree، Rank، Fenwick، Trie و KMP.
+- **فصل‌های ۷ و ۸:** Greedy، Huffman، Dynamic Programming، LCS، Knapsack، Edit Distance، Matrix Chain و Backtracking.
+- **فصل‌های ۹ تا ۱۱:** BFS، DFS، SCC، DSU، MST، مسیرهای وزن‌دار، Flow، Matching، تعریف P و NP، Vertex Cover و [مسیریاب دانشگاه](https://github.com/jozveh-ce/dsa/tree/main/projects/campus-router).
+- **پیش‌نیاز اجرا:** Python مقدماتی. هر درس مثال کوچک، Trace تعاملی، استدلال درستی، تحلیل هزینه، پرسش‌ها و تمرین با Test مستقل دارد. این مسیر گزیدهٔ موضوعات دانشگاهی است، نه ترجمه یا پوشش کامل کتاب.
+
+| مرجع | نقش |
+|---|---|
+| [Introduction to Algorithms, 4th Edition](https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/) · Cormen, Leiserson, Rivest, Stein | مرجع اصلی، [فهرست ناشر](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/11599/4e_toc.pdf)؛ ارجاع بدون بازنشر |
+| [MIT 6.006](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/) و [MIT 6.046J](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/) | Lecture Notes و Recitation؛ رجوع به شرایط OCW |
+| [Open Data Structures](https://opendatastructures.org/) · Pat Morin | پیاده‌سازی و هزینهٔ ساختارها؛ CC BY |
+| [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/) · Jeff Erickson | برهان، DP، Backtracking و Graph؛ متن کتاب CC BY 4.0 |
+| [Algorithms, 4e](https://algs4.cs.princeton.edu/home/) · Princeton | نمونهٔ مکمل Trie، Union-Find و جست‌وجو |
+| [Quera](https://quera.org/) · [CSES](https://cses.fi/problemset/) · [Codeforces](https://codeforces.com/) | تمرین اختیاری؛ پیوند به پلتفرم |
 
 ### ۰۴ · Theory of Computation & Compilers (`theory-and-compilers`)
 

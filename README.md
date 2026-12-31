@@ -4,18 +4,20 @@
 
 # نقشهٔ راه خودآموز مهندسی کامپیوتر
 
-سه مسیر منتشر شده‌اند و ۲۳ موضوع دیگر در برنامه‌اند. **هر مسیر مستقل است.** اگر تازه‌کارید، از اولین Notebook همان مسیر شروع کنید. اگر با برنامه‌نویسی آشنایید، فصل‌های مورد نیاز یا آزمون آن‌ها را از فهرست انتخاب کنید. آموزش‌ها فارسی‌اند و اصطلاحات کامپیوتری به زبان اصلی می‌مانند.
+چهار مسیر منتشر شده‌اند و ۲۲ موضوع دیگر در برنامه‌اند. **هر مسیر مستقل است.** اگر تازه‌کارید، از اولین Notebook همان مسیر شروع کنید. اگر با برنامه‌نویسی آشنایید، فصل‌های مورد نیاز یا آزمون آن‌ها را از فهرست انتخاب کنید. آموزش‌ها فارسی‌اند و اصطلاحات کامپیوتری به زبان اصلی می‌مانند.
 
 | مسیر | درس | سؤال | تمرین | آزمون فصل | دسترسی |
 |---|---|---|---|---|---|
 |۰۰ · **[Git و GitHub](https://jozveh-ce.github.io/git-github/)**|۱۵|۱۰۰|۶۰|۶|[شروع](https://jozveh-ce.github.io/git-github/01-git-basics/01-what-is-git.html) · [Notebook](https://jozveh-ce.github.io/git-github/downloads/git-github-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/git-github/downloads/git-github-offline.zip) · [GitHub](https://github.com/jozveh-ce/git-github)|
 |۰۱ · **[Python و AI](https://jozveh-ce.github.io/python/)**|۴۴|۲۶۴|۱۷۶|۱۱|[شروع](https://jozveh-ce.github.io/python/01-first-steps/01-hello.html) · [Notebook](https://jozveh-ce.github.io/python/downloads/python-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/python/downloads/python-offline.zip) · [GitHub](https://github.com/jozveh-ce/python)|
+|۰۳ · **[Data Structures & Algorithms](https://jozveh-ce.github.io/dsa/)**|۴۴|۲۶۴|۱۷۶|۱۱|[شروع](https://jozveh-ce.github.io/dsa/01-foundations/01-contract.html) · [Notebook](https://jozveh-ce.github.io/dsa/downloads/dsa-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/dsa/downloads/dsa-offline.zip) · [GitHub](https://github.com/jozveh-ce/dsa)|
 |۰۶ · **[Linux و Bash](https://jozveh-ce.github.io/operating-systems/)**|۲۱|۱۳۳|۸۴|۷|[شروع](https://jozveh-ce.github.io/operating-systems/01-terminal/01-terminal.html) · [Notebook](https://jozveh-ce.github.io/operating-systems/downloads/operating-systems-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/operating-systems/downloads/operating-systems-offline.zip) · [GitHub](https://github.com/jozveh-ce/operating-systems)|
 
-[برنامهٔ مطالعهٔ Git](https://github.com/jozveh-ce/git-github/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ Python](https://github.com/jozveh-ce/python/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ Linux](https://github.com/jozveh-ce/operating-systems/blob/main/STUDY.md)
+[برنامهٔ مطالعهٔ Git](https://github.com/jozveh-ce/git-github/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ Python](https://github.com/jozveh-ce/python/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ DSA](https://github.com/jozveh-ce/dsa/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ Linux](https://github.com/jozveh-ce/operating-systems/blob/main/STUDY.md)
 
 - برای شروع کدنویسی [درس print و input](https://jozveh-ce.github.io/python/01-first-steps/01-hello.html) را ببینید. برای کار تیمی، ابتدا [یک Commit بسازید](https://jozveh-ce.github.io/git-github/01-git-basics/01-what-is-git.html).
 - برای AI، چهار فصل انتهای مسیر Python از [NumPy](https://jozveh-ce.github.io/python/08-numerics/01-arrays.html) شروع می‌شوند و مبانی پردازش داده، scikit-learn و PyTorch را پوشش می‌دهند.
+- برای **Data Structures & Algorithms**، [از قرارداد مسئله و Linear Search](https://jozveh-ce.github.io/dsa/01-foundations/01-contract.html) شروع کنید. مسیر با CLRS ویرایش چهارم پیش می‌رود؛ [Trace نمونهٔ Dijkstra](https://jozveh-ce.github.io/dsa/10-paths/03-dijkstra.html#walkthrough) و [منابع هر درس](https://github.com/jozveh-ce/dsa/blob/main/SOURCES.md).
 - مسیر Linux از [Terminal](https://jozveh-ce.github.io/operating-systems/01-terminal/01-terminal.html) تا یک گزارش‌ساز Bash پیش می‌رود. از [Linux Basics for Hackers ویرایش دوم و منابع رسمی](https://github.com/jozveh-ce/operating-systems/blob/main/SOURCES.md) برای بخش‌های مرتبط استفاده شده است.
 
 ## ساختار پروژه
@@ -33,7 +35,7 @@
 | ۰۰ | Git و GitHub | [`git-github`](https://github.com/jozveh-ce/git-github) | ✅ ۱۵ درس |
 | ۰۱ | Python و ورود به AI | [`python`](https://github.com/jozveh-ce/python) | ✅ ۴۴ درس |
 | ۰۲ | Math for Computer Engineering | `math-for-cs` | 🗓️ |
-| ۰۳ | Data Structures & Algorithms | `dsa` | 🗓️ |
+| ۰۳ | Data Structures & Algorithms | [`dsa`](https://github.com/jozveh-ce/dsa) | ✅ ۴۴ درس |
 | ۰۴ | Theory of Computation & Compilers | `theory-and-compilers` | 🗓️ |
 
 ### 🔌 Hardware و Systems
@@ -96,9 +98,9 @@
 
 ## راه‌اندازی و ارزیابی
 
-برای خواندن بدون نصب از سایت یا ZIP آفلاین هر مسیر استفاده کنید. برای اجرای واقعی، تمام Notebookها، ابزار مشترک و پروژه‌ها را با ساختار اصلی نگه دارید. [نصب Git](https://jozveh-ce.github.io/git-github/#setup) · [نصب Python](https://jozveh-ce.github.io/python/#setup) · [آماده‌سازی Linux](https://jozveh-ce.github.io/operating-systems/#setup)
+برای خواندن بدون نصب از سایت یا ZIP آفلاین هر مسیر استفاده کنید. برای اجرای واقعی، تمام Notebookها، ابزار مشترک و پروژه‌ها را با ساختار اصلی نگه دارید. [نصب Git](https://jozveh-ce.github.io/git-github/#setup) · [نصب Python](https://jozveh-ce.github.io/python/#setup) · [آماده‌سازی DSA](https://jozveh-ce.github.io/dsa/#setup) · [آماده‌سازی Linux](https://jozveh-ce.github.io/operating-systems/#setup)
 
-- [x] اجرای درس‌های سه مسیر در Kernel مستقل، تمرین دارای Test در هر درس، آزمون فصل و بررسی ساختار بسته.
+- [x] اجرای درس‌های چهار مسیر در Kernel مستقل، تمرین دارای Test در هر درس، آزمون فصل و بررسی ساختار بسته.
 - [x] سایت با تم تیره و روشن، محتوای آفلاین، PDF، منابع و Glossary فنی به زبان اصلی.
 - [x] Workflow مجزا برای CI و Workflow انتشار Pages. نسخهٔ آموزشی بدون اجرای کد در مرورگر قابل مطالعه است.
 - [ ] بازبینی انسانی مستقل و دریافت بازخورد از دانشجوها؛ انتخاب مسیر بعدی پس از بازخورد.

@@ -251,6 +251,143 @@
 |Macro F1|به هر رقم وزن یکسان بدهید: `average="macro"`|[۱۱٫۴](https://jozveh-ce.github.io/python/11-applied-ai/04-ai-project.html)|
 |Model card|محدودیت‌ها و نتیجه را ثبت کنید: `report["limitations"]`|[۱۱٫۴](https://jozveh-ce.github.io/python/11-applied-ai/04-ai-project.html)|
 
+## Data Structures & Algorithms
+
+اصطلاحات در این جدول به زبان اصلی‌اند. برای دیدن Trace و کد از شمارهٔ درس به نسخهٔ وب بروید.
+
+|Term|نقش در مثال|درس|
+|---|---|---|
+|Specification|می‌گوید کدام جواب قابل قبول است|[۱٫۱](https://jozveh-ce.github.io/dsa/01-foundations/01-contract.html#walkthrough)|
+|ADT|عملیات را مستقل از شیوهٔ نگهداری تعریف می‌کند|[۱٫۱](https://jozveh-ce.github.io/dsa/01-foundations/01-contract.html#walkthrough)|
+|Linear Search|از چپ تا اولین انطباق جلو می‌رود|[۱٫۱](https://jozveh-ce.github.io/dsa/01-foundations/01-contract.html#walkthrough)|
+|Big O|کران بالا را از جایی به بعد بیان می‌کند|[۱٫۲](https://jozveh-ce.github.io/dsa/01-foundations/02-growth.html#walkthrough)|
+|Big Omega|کران پایین را برای تابع هزینه معین می‌کند|[۱٫۲](https://jozveh-ce.github.io/dsa/01-foundations/02-growth.html#walkthrough)|
+|Big Theta|رشد را از بالا و پایین به همان مرتبه محدود می‌کند|[۱٫۲](https://jozveh-ce.github.io/dsa/01-foundations/02-growth.html#walkthrough)|
+|Loop Invariant|گزاره‌ای که پیش از هر دور برقرار است|[۱٫۳](https://jozveh-ce.github.io/dsa/01-foundations/03-insertion.html#walkthrough)|
+|Stable Sort|رکوردهای هم‌کلید را به ترتیب ورود نگه می‌دارد|[۱٫۳](https://jozveh-ce.github.io/dsa/01-foundations/03-insertion.html#walkthrough)|
+|Inversion|یک جفت که مقدار سمت چپ از راست بزرگ‌تر است|[۱٫۳](https://jozveh-ce.github.io/dsa/01-foundations/03-insertion.html#walkthrough)|
+|Lower Bound|اولین Index با مقدار حداقل هدف یا طول Array|[۱٫۴](https://jozveh-ce.github.io/dsa/01-foundations/04-binary.html#walkthrough)|
+|Half-open Interval|مرز چپ عضو بازه است، مرز راست نیست|[۱٫۴](https://jozveh-ce.github.io/dsa/01-foundations/04-binary.html#walkthrough)|
+|Monotone Predicate|نتیجه از جایی به بعد فقط True باقی می‌ماند|[۱٫۴](https://jozveh-ce.github.io/dsa/01-foundations/04-binary.html#walkthrough)|
+|Divide|مسئله را به بخش‌های کوچک‌تر بشکنید|[۲٫۱](https://jozveh-ce.github.io/dsa/02-divide/01-merge.html#walkthrough)|
+|Conquer|هر بخش را به‌طور مستقل حل کنید|[۲٫۱](https://jozveh-ce.github.io/dsa/02-divide/01-merge.html#walkthrough)|
+|Merge|از دو پیشوند مرتب یک نتیجه بسازید|[۲٫۱](https://jozveh-ce.github.io/dsa/02-divide/01-merge.html#walkthrough)|
+|Recurrence|رابطهٔ هزینهٔ یک اندازه با اندازه‌های کوچک‌تر|[۲٫۲](https://jozveh-ce.github.io/dsa/02-divide/02-recurrences.html#walkthrough)|
+|Recursion Tree|محاسبهٔ مجموع کار مستقل در هر سطح|[۲٫۲](https://jozveh-ce.github.io/dsa/02-divide/02-recurrences.html#walkthrough)|
+|Master Theorem|مقایسهٔ سهم برگ‌ها با هزینهٔ ترکیب|[۲٫۲](https://jozveh-ce.github.io/dsa/02-divide/02-recurrences.html#walkthrough)|
+|Pivot|مقدار تعیین‌کنندهٔ مرز گروه‌ها|[۲٫۳](https://jozveh-ce.github.io/dsa/02-divide/03-quick.html#walkthrough)|
+|Partition|عضوها را بر اساس مقایسه با Pivot جدا می‌کند|[۲٫۳](https://jozveh-ce.github.io/dsa/02-divide/03-quick.html#walkthrough)|
+|Randomization|انتخاب را مستقل از ترتیب خصمانهٔ ثابت می‌کند|[۲٫۳](https://jozveh-ce.github.io/dsa/02-divide/03-quick.html#walkthrough)|
+|Order Statistic|عضو در جایگاه مشخص بعد از مرتب‌سازی|[۲٫۴](https://jozveh-ce.github.io/dsa/02-divide/04-selection.html#walkthrough)|
+|Rank|شمارهٔ جایگاه طبق قرارداد انتخابی|[۲٫۴](https://jozveh-ce.github.io/dsa/02-divide/04-selection.html#walkthrough)|
+|Quickselect|پس از Partition فقط یک بخش را نگه می‌دارد|[۲٫۴](https://jozveh-ce.github.io/dsa/02-divide/04-selection.html#walkthrough)|
+|Capacity|تعداد خانه‌های قابل استفاده پیش از رشد|[۳٫۱](https://jozveh-ce.github.io/dsa/03-collections/01-dynamic-array.html#walkthrough)، [۸٫۲](https://jozveh-ce.github.io/dsa/08-dp/02-knapsack.html#walkthrough)، [۱۱٫۱](https://jozveh-ce.github.io/dsa/11-capstone/01-max-flow.html#walkthrough)|
+|Size|تعداد داده‌های معتبر فعلی|[۳٫۱](https://jozveh-ce.github.io/dsa/03-collections/01-dynamic-array.html#walkthrough)|
+|Amortized Analysis|هزینهٔ کل یک دنباله را روی عملیات تقسیم می‌کند|[۳٫۱](https://jozveh-ce.github.io/dsa/03-collections/01-dynamic-array.html#walkthrough)|
+|Node|جای داده و اتصال بعدی است|[۳٫۲](https://jozveh-ce.github.io/dsa/03-collections/02-linked-list.html#walkthrough)|
+|Head|اولین Node قابل دسترسی است|[۳٫۲](https://jozveh-ce.github.io/dsa/03-collections/02-linked-list.html#walkthrough)|
+|Next|ادامهٔ فهرست یا None را نگه می‌دارد|[۳٫۲](https://jozveh-ce.github.io/dsa/03-collections/02-linked-list.html#walkthrough)|
+|Stack|آخرین ورودی در خروج اولویت دارد|[۳٫۳](https://jozveh-ce.github.io/dsa/03-collections/03-stack-queue.html#walkthrough)|
+|Queue|قدیمی‌ترین ورودی باقی‌مانده خارج می‌شود|[۳٫۳](https://jozveh-ce.github.io/dsa/03-collections/03-stack-queue.html#walkthrough)|
+|Ring Buffer|از خانه‌های خالی اول Array دوباره استفاده می‌کند|[۳٫۳](https://jozveh-ce.github.io/dsa/03-collections/03-stack-queue.html#walkthrough)|
+|Chaining|برخوردها را در یک گروه وابسته به خانه نگه می‌دارد|[۳٫۴](https://jozveh-ce.github.io/dsa/03-collections/04-hash-tables.html#walkthrough)|
+|Linear Probing|خانه‌های بعدی را به ترتیب بررسی می‌کند|[۳٫۴](https://jozveh-ce.github.io/dsa/03-collections/04-hash-tables.html#walkthrough)|
+|Tombstone|حذف را از خانه‌ای که هرگز پر نشده متمایز می‌کند|[۳٫۴](https://jozveh-ce.github.io/dsa/03-collections/04-hash-tables.html#walkthrough)|
+|Heap Property|یک رابطهٔ محلی میان والد و فرزند|[۴٫۱](https://jozveh-ce.github.io/dsa/04-sorting/01-heapsort.html#walkthrough)|
+|Sift-down|پایین بردن عضو نامناسب از ریشهٔ زیر‌درخت|[۴٫۱](https://jozveh-ce.github.io/dsa/04-sorting/01-heapsort.html#walkthrough)|
+|Heap Size|تعداد اعضایی که هنوز وارد خروجی قطعی نشده‌اند|[۴٫۱](https://jozveh-ce.github.io/dsa/04-sorting/01-heapsort.html#walkthrough)|
+|Priority|معیار تصمیم برای خروج|[۴٫۲](https://jozveh-ce.github.io/dsa/04-sorting/02-priority-queue.html#walkthrough)|
+|Tie-breaker|قاعدهٔ ثانویه هنگام اولویت برابر|[۴٫۲](https://jozveh-ce.github.io/dsa/04-sorting/02-priority-queue.html#walkthrough)|
+|Lazy deletion|ورودی قدیمی را هنگام خروج نادیده می‌گیرد|[۴٫۲](https://jozveh-ce.github.io/dsa/04-sorting/02-priority-queue.html#walkthrough)|
+|Comparison Model|ترتیب فقط از مقایسه‌ها معلوم می‌شود|[۴٫۳](https://jozveh-ce.github.io/dsa/04-sorting/03-counting.html#walkthrough)|
+|Counting Sort|از دامنهٔ محدود کلیدها استفاده می‌کند|[۴٫۳](https://jozveh-ce.github.io/dsa/04-sorting/03-counting.html#walkthrough)|
+|Cumulative Count|مرز انتهایی بازهٔ هر کلید را مشخص می‌کند|[۴٫۳](https://jozveh-ce.github.io/dsa/04-sorting/03-counting.html#walkthrough)|
+|Radix|پایهٔ نمایش رقم‌ها را تعیین می‌کند|[۴٫۴](https://jozveh-ce.github.io/dsa/04-sorting/04-radix.html#walkthrough)|
+|LSD|پردازش از کم‌ارزش‌ترین رقم آغاز می‌شود|[۴٫۴](https://jozveh-ce.github.io/dsa/04-sorting/04-radix.html#walkthrough)|
+|Bucket|مقادیر یک محدوده را برای کار محلی جمع می‌کند|[۴٫۴](https://jozveh-ce.github.io/dsa/04-sorting/04-radix.html#walkthrough)|
+|Root|اولین Node که والد ندارد|[۵٫۱](https://jozveh-ce.github.io/dsa/05-trees/01-traversals.html#walkthrough)|
+|Leaf|هیچ فرزندی ندارد|[۵٫۱](https://jozveh-ce.github.io/dsa/05-trees/01-traversals.html#walkthrough)|
+|Traversal|زمان بازدید نسبت به فرزندان را مشخص می‌کند|[۵٫۱](https://jozveh-ce.github.io/dsa/05-trees/01-traversals.html#walkthrough)|
+|Search Path|هر مقایسه فقط یک سمت را نگه می‌دارد|[۵٫۲](https://jozveh-ce.github.io/dsa/05-trees/02-bst.html#walkthrough)|
+|Successor|نزدیک‌ترین کلید بزرگ‌تر است|[۵٫۲](https://jozveh-ce.github.io/dsa/05-trees/02-bst.html#walkthrough)|
+|Transplant|جای زیر‌درخت قبلی را در والد عوض می‌کند|[۵٫۲](https://jozveh-ce.github.io/dsa/05-trees/02-bst.html#walkthrough)|
+|Rotation|ترتیب Inorder را ثابت نگه می‌دارد|[۵٫۳](https://jozveh-ce.github.io/dsa/05-trees/03-balancing.html#walkthrough)|
+|Balance Factor|اختلاف ارتفاع چپ و راست در AVL است|[۵٫۳](https://jozveh-ce.github.io/dsa/05-trees/03-balancing.html#walkthrough)|
+|Black Height|تعداد گره‌های سیاه روی مسیر تا برگ تهی را می‌سنجد|[۵٫۳](https://jozveh-ce.github.io/dsa/05-trees/03-balancing.html#walkthrough)|
+|Minimum Degree|حداقل تعداد فرزندان Node داخلی غیرریشه را تعیین می‌کند|[۵٫۴](https://jozveh-ce.github.io/dsa/05-trees/04-b-tree.html#walkthrough)|
+|Split|یک Node پُر را به دو طرف و یک کلید جدا می‌کند|[۵٫۴](https://jozveh-ce.github.io/dsa/05-trees/04-b-tree.html#walkthrough)|
+|Separator|دامنهٔ کلیدهای دو فرزند را از هم جدا می‌کند|[۵٫۴](https://jozveh-ce.github.io/dsa/05-trees/04-b-tree.html#walkthrough)|
+|Augmentation|اطلاعات اضافهٔ قابل نگهداری از فرزندان|[۶٫۱](https://jozveh-ce.github.io/dsa/06-indexes/01-rank.html#walkthrough)|
+|Subtree Size|تعداد Nodeها با احتساب خود ریشه|[۶٫۱](https://jozveh-ce.github.io/dsa/06-indexes/01-rank.html#walkthrough)|
+|Select|بازیابی کلید با رتبهٔ داده‌شده|[۶٫۱](https://jozveh-ce.github.io/dsa/06-indexes/01-rank.html#walkthrough)|
+|Prefix Sum|مجموع داده از شروع تا یک مرز|[۶٫۲](https://jozveh-ce.github.io/dsa/06-indexes/02-fenwick.html#walkthrough)|
+|Point Update|تغییر یک مقدار با افزودن Delta|[۶٫۲](https://jozveh-ce.github.io/dsa/06-indexes/02-fenwick.html#walkthrough)|
+|Lowbit|اندازهٔ بلوک پایان‌یافته در هر Index داخلی|[۶٫۲](https://jozveh-ce.github.io/dsa/06-indexes/02-fenwick.html#walkthrough)|
+|Trie|ساختار درختی بر مبنای نویسه‌های Prefix|[۶٫۳](https://jozveh-ce.github.io/dsa/06-indexes/03-trie.html#walkthrough)|
+|Terminal marker|وجود خود واژه در انتهای مسیر را جدا مشخص می‌کند|[۶٫۳](https://jozveh-ce.github.io/dsa/06-indexes/03-trie.html#walkthrough)|
+|Autocomplete|تکمیل ورودی از زیر‌درخت پیشوند|[۶٫۳](https://jozveh-ce.github.io/dsa/06-indexes/03-trie.html#walkthrough)|
+|Pattern|متنی که باید در متن بزرگ‌تر پیدا شود|[۶٫۴](https://jozveh-ce.github.io/dsa/06-indexes/04-kmp.html#walkthrough)|
+|Border|پیشوندِ کوتاه‌تر که پسوند هم هست|[۶٫۴](https://jozveh-ce.github.io/dsa/06-indexes/04-kmp.html#walkthrough)|
+|Prefix Function|بلندترین Border هر پیشوند را ثبت می‌کند|[۶٫۴](https://jozveh-ce.github.io/dsa/06-indexes/04-kmp.html#walkthrough)|
+|Feasible Solution|هیچ دو جلسهٔ انتخابی هم‌پوشانی ندارند|[۷٫۱](https://jozveh-ce.github.io/dsa/07-design/01-activity.html#walkthrough)|
+|Greedy Choice|در هر مرحله زودترین پایان مجاز را می‌گیریم|[۷٫۱](https://jozveh-ce.github.io/dsa/07-design/01-activity.html#walkthrough)|
+|Exchange Argument|بدون افت کیفیت انتخاب اول جواب بهینه را جایگزین می‌کنیم|[۷٫۱](https://jozveh-ce.github.io/dsa/07-design/01-activity.html#walkthrough)|
+|Prefix-free Code|کد یک نماد ابتدای کد دیگری نیست|[۷٫۲](https://jozveh-ce.github.io/dsa/07-design/02-huffman.html#walkthrough)|
+|Weighted Path Length|عمق هر برگ با فراوانی آن وزن می‌گیرد|[۷٫۲](https://jozveh-ce.github.io/dsa/07-design/02-huffman.html#walkthrough)|
+|Huffman Tree|از پایین با پیوند دو گزینهٔ سبک‌تر ساخته می‌شود|[۷٫۲](https://jozveh-ce.github.io/dsa/07-design/02-huffman.html#walkthrough)|
+|State|طول باقیمانده را برای تصمیم بعد نگه می‌دارد|[۷٫۳](https://jozveh-ce.github.io/dsa/07-design/03-rod.html#walkthrough)|
+|Memoization|فراخوانی تکراری را از Cache پاسخ می‌دهد|[۷٫۳](https://jozveh-ce.github.io/dsa/07-design/03-rod.html#walkthrough)|
+|Tabulation|جواب‌ها را با ترتیب از کوچک به بزرگ می‌سازد|[۷٫۳](https://jozveh-ce.github.io/dsa/07-design/03-rod.html#walkthrough)|
+|Subsequence|چند جایگاه به ترتیب با امکان فاصله|[۷٫۴](https://jozveh-ce.github.io/dsa/07-design/04-lcs.html#walkthrough)|
+|DP Table|طول بهینه برای دو پیشوند|[۷٫۴](https://jozveh-ce.github.io/dsa/07-design/04-lcs.html#walkthrough)|
+|Reconstruction|برگشت از مقدار هدف به یک شاهد واقعی|[۷٫۴](https://jozveh-ce.github.io/dsa/07-design/04-lcs.html#walkthrough)|
+|Matrix Chain|ترتیب ورودی ثابت و مرزبندی متغیر است|[۸٫۱](https://jozveh-ce.github.io/dsa/08-dp/01-matrix-chain.html#walkthrough)|
+|Split Point|آخرین ضرب یک بازه را تعیین می‌کند|[۸٫۱](https://jozveh-ce.github.io/dsa/08-dp/01-matrix-chain.html#walkthrough)|
+|Interval DP|State با دو سر یک بازه مشخص می‌شود|[۸٫۱](https://jozveh-ce.github.io/dsa/08-dp/01-matrix-chain.html#walkthrough)|
+|0/1 Choice|هر مورد یا انتخاب می‌شود یا نمی‌شود|[۸٫۲](https://jozveh-ce.github.io/dsa/08-dp/02-knapsack.html#walkthrough)|
+|Pseudopolynomial|زمان به مقدار عدد ورودی هم وابسته است|[۸٫۲](https://jozveh-ce.github.io/dsa/08-dp/02-knapsack.html#walkthrough)|
+|Edit Distance|هزینهٔ ارزان‌ترین دنبالهٔ ویرایش‌هاست|[۸٫۳](https://jozveh-ce.github.io/dsa/08-dp/03-edit-distance.html#walkthrough)|
+|Substitution|یک نویسه را به دیگری تغییر می‌دهد|[۸٫۳](https://jozveh-ce.github.io/dsa/08-dp/03-edit-distance.html#walkthrough)|
+|Rolling Array|فقط بخش لازم از جدول قبلی را نگه می‌دارد|[۸٫۳](https://jozveh-ce.github.io/dsa/08-dp/03-edit-distance.html#walkthrough)|
+|Backtracking|پس از بازگشت، انتخاب فعلی را پس می‌گیرد|[۸٫۴](https://jozveh-ce.github.io/dsa/08-dp/04-backtracking.html#walkthrough)|
+|Pruning|ادامهٔ پیشوندی را که تکمیل معتبر ندارد حذف می‌کند|[۸٫۴](https://jozveh-ce.github.io/dsa/08-dp/04-backtracking.html#walkthrough)|
+|Feasibility|امکان رعایت همهٔ محدودیت‌ها را می‌سنجد|[۸٫۴](https://jozveh-ce.github.io/dsa/08-dp/04-backtracking.html#walkthrough)|
+|Adjacency List|برای هر رأس همسایه‌هایش را نگه می‌دارد|[۹٫۱](https://jozveh-ce.github.io/dsa/09-graphs/01-bfs.html#walkthrough)|
+|BFS|رأس‌ها را به ترتیب فاصلهٔ بدون وزن می‌گشاید|[۹٫۱](https://jozveh-ce.github.io/dsa/09-graphs/01-bfs.html#walkthrough)|
+|Parent|مسیر شاهد را به سمت مبدأ دنبال می‌کند|[۹٫۱](https://jozveh-ce.github.io/dsa/09-graphs/01-bfs.html#walkthrough)|
+|DFS|پیش از برگشت در یک مسیر تا انتها پیش می‌رود|[۹٫۲](https://jozveh-ce.github.io/dsa/09-graphs/02-dfs.html#walkthrough)|
+|Back Edge|در DFS جهت‌دار به مسیر فعال برمی‌گردد|[۹٫۲](https://jozveh-ce.github.io/dsa/09-graphs/02-dfs.html#walkthrough)|
+|Topological Order|برای هر رابطهٔ پیش‌نیازی، مبدأ زودتر می‌آید|[۹٫۲](https://jozveh-ce.github.io/dsa/09-graphs/02-dfs.html#walkthrough)|
+|SCC|بزرگ‌ترین گروه از لحاظ شمول با دسترسی دوطرفه|[۹٫۳](https://jozveh-ce.github.io/dsa/09-graphs/03-scc.html#walkthrough)|
+|Transpose|جهت تمام یال‌ها را عوض می‌کند|[۹٫۳](https://jozveh-ce.github.io/dsa/09-graphs/03-scc.html#walkthrough)|
+|Condensation|هر SCC را به یک رأس تبدیل می‌کند|[۹٫۳](https://jozveh-ce.github.io/dsa/09-graphs/03-scc.html#walkthrough)|
+|Find|نمایندهٔ مجموعهٔ عضو را می‌یابد|[۹٫۴](https://jozveh-ce.github.io/dsa/09-graphs/04-union-find.html#walkthrough)|
+|Union by Size|ریشهٔ مجموعهٔ کوچک‌تر را به بزرگ‌تر وصل می‌کند|[۹٫۴](https://jozveh-ce.github.io/dsa/09-graphs/04-union-find.html#walkthrough)|
+|Path Compression|در بازگشت مسیرهای بعدی را کوتاه می‌کند|[۹٫۴](https://jozveh-ce.github.io/dsa/09-graphs/04-union-find.html#walkthrough)|
+|Spanning Tree|همهٔ رأس‌ها را بدون Cycle متصل می‌کند|[۱۰٫۱](https://jozveh-ce.github.io/dsa/10-paths/01-mst.html#walkthrough)|
+|Cut|رأس‌ها را به دو بخش جدا تقسیم می‌کند|[۱۰٫۱](https://jozveh-ce.github.io/dsa/10-paths/01-mst.html#walkthrough)|
+|Safe Edge|انتخابش با دست‌کم یک جواب بهینه سازگار است|[۱۰٫۱](https://jozveh-ce.github.io/dsa/10-paths/01-mst.html#walkthrough)|
+|Relaxation|با یک مسیر تازه مقدار بهترین فاصلهٔ شناخته‌شده را کم می‌کند|[۱۰٫۲](https://jozveh-ce.github.io/dsa/10-paths/02-bellman-ford.html#walkthrough)|
+|Negative Cycle|دور با هزینهٔ کل منفی است|[۱۰٫۲](https://jozveh-ce.github.io/dsa/10-paths/02-bellman-ford.html#walkthrough)|
+|Reachability|مشخص می‌کند دور منفی روی مسئلهٔ مبدأ اثر دارد یا نه|[۱۰٫۲](https://jozveh-ce.github.io/dsa/10-paths/02-bellman-ford.html#walkthrough)|
+|Tentative distance|هزینهٔ بهترین مسیر شناخته‌شده تا این لحظه|[۱۰٫۳](https://jozveh-ce.github.io/dsa/10-paths/03-dijkstra.html#walkthrough)|
+|Stale entry|ورودی قدیمی Heap با هزینهٔ بیشتر از مقدار فعلی|[۱۰٫۳](https://jozveh-ce.github.io/dsa/10-paths/03-dijkstra.html#walkthrough)|
+|Settled vertex|رأسی که کمینهٔ معتبر آن دیگر بهبود نمی‌یابد|[۱۰٫۳](https://jozveh-ce.github.io/dsa/10-paths/03-dijkstra.html#walkthrough)|
+|All-pairs|هزینهٔ بین تمام مبدأها و مقصدها را می‌خواهیم|[۱۰٫۴](https://jozveh-ce.github.io/dsa/10-paths/04-floyd.html#walkthrough)|
+|Intermediate vertex|یکی از رأس‌های درون مسیر است|[۱۰٫۴](https://jozveh-ce.github.io/dsa/10-paths/04-floyd.html#walkthrough)|
+|Distance Matrix|خانهٔ سطر i و ستون j نمایندهٔ هزینه از i به j است|[۱۰٫۴](https://jozveh-ce.github.io/dsa/10-paths/04-floyd.html#walkthrough)|
+|Residual Graph|امکان افزایش و پس‌گرفتن جریان قبلی را نشان می‌دهد|[۱۱٫۱](https://jozveh-ce.github.io/dsa/11-capstone/01-max-flow.html#walkthrough)|
+|Minimum Cut|ارزان‌ترین جدایی مبدأ از مقصد از نظر ظرفیت است|[۱۱٫۱](https://jozveh-ce.github.io/dsa/11-capstone/01-max-flow.html#walkthrough)|
+|Matching|در مجموعهٔ Edgeها هیچ دو مورد رأس مشترک ندارند|[۱۱٫۲](https://jozveh-ce.github.io/dsa/11-capstone/02-matching.html#walkthrough)|
+|Alternating Path|به تناوب از Edgeهای انتخاب‌نشده و انتخاب‌شده می‌گذرد|[۱۱٫۲](https://jozveh-ce.github.io/dsa/11-capstone/02-matching.html#walkthrough)|
+|Maximum Cardinality|تعداد جفت‌ها را تا بیشترین مقدار ممکن می‌رساند|[۱۱٫۲](https://jozveh-ce.github.io/dsa/11-capstone/02-matching.html#walkthrough)|
+|Certificate|شاهدی برای بررسی یک پاسخ مثبت است|[۱۱٫۳](https://jozveh-ce.github.io/dsa/11-capstone/03-limits.html#walkthrough)|
+|Reduction|مسئله‌ای را با حفظ جواب تصمیم به مسئلهٔ دیگر تبدیل می‌کند|[۱۱٫۳](https://jozveh-ce.github.io/dsa/11-capstone/03-limits.html#walkthrough)|
+|Approximation Ratio|کیفیت پاسخ شدنی را با بهینه مقایسه می‌کند|[۱۱٫۳](https://jozveh-ce.github.io/dsa/11-capstone/03-limits.html#walkthrough)|
+|Objective|تعریف می‌کند چه چیزی کمینه شود|[۱۱٫۴](https://jozveh-ce.github.io/dsa/11-capstone/04-campus.html#walkthrough)|
+|Path witness|زنجیره‌ای از رأس‌های واقعاً متصل است|[۱۱٫۴](https://jozveh-ce.github.io/dsa/11-capstone/04-campus.html#walkthrough)|
+|Differential Testing|نتیجه را با یک حل‌گر مستقل مقایسه می‌کند|[۱۱٫۴](https://jozveh-ce.github.io/dsa/11-capstone/04-campus.html#walkthrough)|
+
 ## Linux و Bash
 
 |Term|کاربرد در درس|نمونه|
@@ -319,7 +456,7 @@
 |Validation|ردیف ناقص نباید در آمار پنهان شود.|[۷٫۳](https://jozveh-ce.github.io/operating-systems/07-project/03-capstone.html)|
 |Acceptance Test|انتظار را مستقل از پیاده‌سازی بسازید.|[۷٫۳](https://jozveh-ce.github.io/operating-systems/07-project/03-capstone.html)|
 
-## اصطلاحات ذخیره‌شده برای مسیرهای بعدی
+## اصطلاحات تکمیلی و مسیرهای بعدی
 
 `Staging Area (Index)` · `Pull Request` · `Data Type` · `Conditional` · `Exception` · `Library` · `Framework` · `Compiler` · `Interpreter` · `Bug` · `Debugging` · `Testing` · `Refactoring` · `API` · `Concurrency` · `Algorithm` · `Data Structure` · `Linked List` · `Stack` · `Queue` · `Graph` · `Hash Table` · `Recursion` · `Time Complexity` · `Dynamic Programming` · `Greedy Algorithm` · `Logic Gate` · `Processor (CPU)` · `Register` · `Cache` · `Instruction Set` · `Operating System` · `Thread` · `Scheduling` · `Concurrency` · `Virtual Memory` · `File System` · `Network` · `Packet` · `Router` · `Bandwidth` · `Latency` · `IP Address` · `Domain Name System (DNS)` · `Socket` · `Firewall` · `Dataset` · `Training` · `Model` · `Overfitting` · `Neural Network` · `Gradient Descent` · `Loss Function` · `Embedding` · `Large Language Model (LLM)` · `Reinforcement Learning` · `Data leakage` · `Accuracy` · `Cryptography` · `Encryption` · `Hash Function` · `Digital Signature` · `Public Key` · `Vulnerability` · `Blockchain` · `Consensus` · `Smart Contract` · `Wallet` · `Database` · `Query` · `Server` · `Client` · `Deployment` · `Container` · `Virtual Machine` · `Cloud Computing`
 
