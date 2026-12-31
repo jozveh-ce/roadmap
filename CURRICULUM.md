@@ -32,8 +32,8 @@
 
 ### ۰۰ · Git و GitHub (`git-github`)
 
-- **سرفصل‌ها:** مبانی گیت (کامیت، تاریخچه، برگشت) · GitHub (remote، push، pull، README و Markdown) · شاخه، ادغام و حل تعارض · همکاری (Fork، Pull Request، Issue، بازبینی کد) · GitHub Actions، Pages و Releases · متن‌باز، مجوزها، درون گیت و جعبه‌ابزار حرفه‌ای (stash، cherry-pick، bisect، reflog، hook)
-- **وضعیت:** ✅ کامل؛ ۱۵ درس در ۶ بخش ([سرفصل کامل](https://github.com/jozveh-ce/git-github#readme))
+- **سرفصل‌ها:** مبانی Git (Commit، تاریخچه، برگشت) · GitHub (remote، push، pull، README و Markdown) · Branch، Merge و حل Conflict · همکاری (Fork، Pull Request، Issue، Code Review) · GitHub Actions، Pages و Releases · Open Source، مجوزها، درون Git و جعبه‌ابزار حرفه‌ای (stash، cherry-pick، bisect، reflog، hook)
+- **وضعیت:** ✅ ۱۵ درس، ۶۰ تمرین و ۱۰۰ پرسش در ۶ فصل ([سرفصل کامل](https://github.com/jozveh-ce/git-github#readme))
 - **معادل دانشگاهی:** ندارد؛ مهارت پایه برای همه‌ی درس‌ها و پروژه‌ها
 
 | منبع | نوع | مجوز |
@@ -43,15 +43,18 @@
 | [GitHub Docs](https://docs.github.com/) | مستندات | 🟢 CC BY 4.0 |
 | [GitHub Skills](https://skills.github.com/) | تمرین تعاملی | — |
 
-### ۰۱ · برنامه‌نویسی پایتون و ورود به هوش مصنوعی (`python`)
+**تمرین تکمیلی:** انتخاب Hunk، Interactive Rebase، SSH Signing، Git LFS، Submodule و [پروژهٔ تیمی](https://github.com/jozveh-ce/git-github/tree/main/projects/team-release).
 
-**[وبگاه ۴۴ درس](https://jozveh-ce.github.io/python/) · [نوت‌بوک‌ها](https://github.com/jozveh-ce/python) · [منابع دقیق هر درس](https://github.com/jozveh-ce/python/blob/main/SOURCES.md) · [نقشه و شیوهٔ مطالعه](https://github.com/jozveh-ce/python/blob/main/STUDY.md)**
+### ۰۱ · Python و ورود به AI (`python`)
 
-- **فصل‌های ۱ تا ۳:** چاپ و ورودی، نوع و تبدیل، متن فارسی، تصمیم و حلقه، فهرست و مجموعه، تابع، دامنه و جست‌وجو.
-- **فصل‌های ۴ تا ۷:** استثنا، فایل، محیط مجازی و بسته، شیءگرایی، pytest، مولد، دکوراتور، زمان و سرویس، SQLite، هم‌زمانی، ابزار خط فرمان قابل نصب.
-- **فصل‌های ۸ و ۹:** NumPy، شکل و محور، محاسبات برداری، گرادیان، Matplotlib، pandas، ساخت و پاک‌سازی جدول، سری زمانی و بازنمونه‌گیری با SciPy.
-- **فصل‌های ۱۰ و ۱۱:** پیش‌پردازش، تفکیک داده و اعتبارسنجی، معیارها، طبقه‌بندی و رگرسیون، متن فارسی، PCA و خوشه‌بندی، آشنایی عملی با شبکهٔ عصبی و کارت مدل ارقام.
-- **ارتباط دانشگاهی:** مبانی کامپیوتر و برنامه‌سازی، برنامه‌سازی پیشرفته، مقدمات تحلیل داده. این بخش پایانی پایهٔ عملی برای مسیرهای تخصصی هوش مصنوعی است و جایگزین دروس مستقل آمار، یادگیری ماشین و یادگیری عمیق نیست.
+**[وبگاه ۴۴ درس](https://jozveh-ce.github.io/python/) · [Notebook‌ها](https://github.com/jozveh-ce/python) · [منابع دقیق هر درس](https://github.com/jozveh-ce/python/blob/main/SOURCES.md) · [نقشه و شیوهٔ مطالعه](https://github.com/jozveh-ce/python/blob/main/STUDY.md)**
+
+- **فصل‌های ۱ تا ۳:** چاپ و ورودی، نوع و تبدیل، متن فارسی، تصمیم و حلقه، فهرست و مجموعه، Function، دامنه و جست‌وجو.
+- **فصل‌های ۴ تا ۷:** Exception، File، Virtual Environment و بسته، OOP، pytest، مولد، دکوراتور، زمان و سرویس، SQLite، هم‌زمانی، ابزار Command Line قابل نصب.
+- **فصل‌های ۸ و ۹:** NumPy، شکل و محور، محاسبات برداری، Gradient، Matplotlib، pandas، ساخت و پاک‌سازی جدول، سری زمانی و Resampling با SciPy.
+- **فصل‌های ۱۰ و ۱۱:** پیش‌پردازش، تفکیک داده و اعتبارسنجی، معیارها، Classification و Regression، متن فارسی، PCA و Clustering، آشنایی عملی با Neural Network و Model Card ارقام.
+- **نسخهٔ دوم:** ۱۱ آزمون فصل و ۱۷۶ تمرین. Binary I/O، Custom Exception، ABC، Multiprocessing، Ruff، mypy، GroupKFold، TimeSeriesSplit، Decision Tree، Random Forest و [PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) نیز کارگاه عملی دارند.
+- **ارتباط دانشگاهی:** مبانی کامپیوتر و برنامه‌سازی، برنامه‌سازی پیشرفته، مقدمات تحلیل داده. این بخش پایانی پایهٔ عملی برای مسیرهای تخصصی AI است و جایگزین دروس مستقل آمار، Machine Learning و Deep Learning نیست.
 
 | منبع | نوع | مجوز یا شیوهٔ استفاده |
 |---|---|---|
@@ -63,7 +66,7 @@
 | [CS50P](https://cs50.harvard.edu/python/) | دورهٔ تکمیلی | 🟡 CC BY-NC-SA 4.0 |
 | [کوئرا](https://quera.org/) | تمرین فارسی | پیوند به وبگاه |
 
-### ۰۲ · ریاضیات برای کامپیوتر (`math-for-cs`)
+### ۰۲ · Math for Computer Engineering (`math-for-cs`)
 
 - **سرفصل‌ها:** منطق و روش‌های اثبات · مجموعه، رابطه و تابع · شمارش و ترکیبیات · نظریه‌ی گراف · احتمال و آمار · جبر خطی · حسابان و بهینه‌سازی برای یادگیری ماشین؛ همه با مصورسازی در پایتون
 - **معادل دانشگاهی:** ریاضیات گسسته · آمار و احتمال مهندسی · جبر خطی · ریاضی عمومی
@@ -75,7 +78,7 @@
 | [Linear Algebra Done Right](https://linear.axler.net/) (ویرایش ۴) ⭐ ترجمه‌ی فارسی رایگان | کتاب | 🟡 CC BY-NC 4.0 |
 | [Mathematics for Machine Learning](https://mml-book.github.io/) | کتاب | 🔴 رایگان برای مطالعه |
 
-### ۰۳ · ساختمان داده و الگوریتم (`dsa`)
+### ۰۳ · Data Structures & Algorithms (`dsa`)
 
 - **سرفصل‌ها:** تحلیل الگوریتم و نماد O · آرایه، لیست پیوندی، پشته و صف · درهم‌سازی · درخت، درخت جست‌وجوی دودویی و heap · گراف و پیمایش · مرتب‌سازی و جست‌وجو · بازگشت، تقسیم و غلبه، الگوریتم حریصانه و برنامه‌نویسی پویا · مقدمه‌ی NP-کامل
 - **معادل دانشگاهی:** ساختمان داده‌ها و الگوریتم‌ها · طراحی الگوریتم‌ها
@@ -87,7 +90,7 @@
 | Introduction to Algorithms (CLRS) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
 | [کوئرا](https://quera.org/) و [Codeforces](https://codeforces.com/) | تمرین | — |
 
-### ۰۴ · نظریه‌ی محاسبات و کامپایلر (`theory-and-compilers`)
+### ۰۴ · Theory of Computation & Compilers (`theory-and-compilers`)
 
 - **سرفصل‌ها:** زبان‌های منظم، عبارت‌های منظم و ماشین‌های متناهی · گرامرهای مستقل از متن و ماشین پشته‌ای · ماشین تورینگ و تصمیم‌پذیری · مقدمه‌ی پیچیدگی (P و NP) · کامپایلر: تحلیل لغوی، تجزیه و تولید کد، با ساختن یک مفسر کوچک در پایتون
 - **معادل دانشگاهی:** نظریه‌ی زبان‌ها و ماشین‌ها · طراحی کامپایلرها
@@ -103,7 +106,7 @@
 
 ## 🔌 سخت‌افزار و سیستم
 
-### ۰۵ · مدار منطقی و معماری کامپیوتر (`computer-hardware`)
+### ۰۵ · Digital Logic & Computer Architecture (`computer-hardware`)
 
 - **سرفصل‌ها:** سیستم‌های عددی و نمایش داده · جبر بول و گیت‌های منطقی · مدارهای ترکیبی و ترتیبی · ALU، ثبات و حافظه · معماری پردازنده، مجموعه‌دستورالعمل و زبان اسمبلی · خط لوله و حافظه‌ی نهان · پروژه: ساختن یک کامپیوتر ساده از گیت NAND با شبیه‌سازی در پایتون
 - **معادل دانشگاهی:** مدار منطقی · معماری کامپیوتر · ریزپردازنده و زبان اسمبلی
@@ -115,21 +118,26 @@
 | [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | شبیه‌ساز مدار | 🟢 GPL-3.0 |
 | Digital Design و Computer System Architecture (موریس مانو) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
 
-### ۰۶ · سیستم‌عامل و لینوکس (`operating-systems`)
+### ۰۶ · Operating Systems، Linux و Bash (`operating-systems`)
 
-- **سرفصل‌ها:** خط فرمان لینوکس و اسکریپت‌نویسی Bash · فرایند و نخ · زمان‌بندی پردازنده · همروندی و همگام‌سازی · مدیریت حافظه و حافظه‌ی مجازی · سیستم فایل و ورودی/خروجی؛ با شبیه‌سازی در پایتون
-- **معادل دانشگاهی:** سیستم‌های عامل
+**[۲۱ درس عملی](https://jozveh-ce.github.io/operating-systems/) · [Repository](https://github.com/jozveh-ce/operating-systems) · [تطبیق فصل‌های کتاب](https://github.com/jozveh-ce/operating-systems/blob/main/SOURCES.md)**
 
-| منبع | نوع | مجوز |
+- **فصل‌های ۱ تا ۳:** Terminal، Bash، Path، Pipeline، grep، sed، awk، Permission، Link و Restore.
+- **فصل‌های ۴ و ۵:** Process، Signal، Scheduling، Virtual Memory، FHS، Package، systemd و Filesystem.
+- **فصل‌های ۶ و ۷:** Bash Scripting، Debugging، Test، تفسیر HTTP، Timer و [پروژهٔ Log Report](https://github.com/jozveh-ce/operating-systems/tree/main/projects/log-report).
+- **دامنه:** بخش عملی Linux منتشر شده است. طراحی کامل Kernel، مباحث عمیق OS و آزمایش‌های xv6 در این نسخه ادعا نشده‌اند.
+
+| منبع | کاربرد | شیوهٔ استفاده |
 |---|---|---|
-| [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/) | کتاب | 🔴 رایگان برای مطالعه؛ نویسندگان خواسته‌اند فقط لینک بدهیم |
-| [MIT 6.1810 و xv6](https://pdos.csail.mit.edu/6.1810/) | دوره و سیستم‌عامل آموزشی | 🟢 کد xv6: MIT |
-| [ترم گمشده (Missing Semester)](https://missing-semester-fa.github.io/) ⭐ | دوره (Shell و ابزارها) | 🟡 CC BY-NC-SA 4.0 |
-| [The Linux Command Line](https://linuxcommand.org/tlcl.php) | کتاب | 🔴 CC BY-NC-ND |
-| [جادی](https://jadi.net/) ⭐ | وبلاگ، پادکست و ویدیوهای فارسی درباره‌ی لینوکس و نرم‌افزار آزاد | — |
-| Operating System Concepts (Silberschatz) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
+| [Linux Basics for Hackers, 2nd Edition](https://nostarch.com/linux-basics-hackers-2nd-edition) · OccupyTheWeb، ۲۰۲۵ | ۱۱ فصل منتخب و فعالیت مطالعه در ۱۹ درس | فقط ارجاع؛ بدون بازنشر متن یا PDF تجاری |
+| [The Linux Command Line](https://linuxcommand.org/tlcl.php) | Bash و Terminal | لینک به ناشر |
+| [GNU Bash](https://www.gnu.org/software/bash/manual/bash.html) و [Coreutils](https://www.gnu.org/software/coreutils/manual/coreutils.html) | رفتار فرمان‌ها | لینک مستندات رسمی |
+| [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/) | مدل‌های OS | فقط پیوند به نویسندگان |
+| [MIT 6.1810 / xv6](https://pdos.csail.mit.edu/6.1810/) | مطالعهٔ تخصصی بعدی | رجوع به مجوز همان منبع |
+| [جادی](https://jadi.net/) | منابع فارسی Linux | پیوند به وبگاه |
+| Operating System Concepts · Silberschatz et al. | مرجع دانشگاهی | دارای حق نشر |
 
-### ۰۷ · شبکه‌های کامپیوتری (`computer-networks`)
+### ۰۷ · Computer Networks (`computer-networks`)
 
 - **سرفصل‌ها:** مدل‌های لایه‌ای (OSI و TCP/IP) · لایه‌ی کاربرد (HTTP، DNS، ایمیل) · لایه‌ی انتقال (TCP، UDP، کنترل ازدحام) · لایه‌ی شبکه (IP، زیرشبکه، مسیریابی) · لایه‌ی پیوند و شبکه‌ی محلی · برنامه‌نویسی سوکت با پایتون · تحلیل بسته‌ها با Wireshark و Scapy
 - **معادل دانشگاهی:** شبکه‌های کامپیوتری
@@ -141,7 +149,7 @@
 | [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) | کتاب | 🔴 CC BY-NC-ND |
 | [Wireshark](https://www.wireshark.org/) و [Scapy](https://scapy.net/) | ابزار | 🟢 GPL |
 
-### ۰۸ · سیستم‌های نهفته و اینترنت اشیا (`embedded-iot`)
+### ۰۸ · Embedded Systems & IoT (`embedded-iot`)
 
 - **سرفصل‌ها:** مبانی الکترونیک و میکروکنترلر · MicroPython روی ESP32 و Raspberry Pi Pico · حسگرها و عملگرها · پروتکل‌ها (UART، I2C، SPI، MQTT) · پروژه‌های اینترنت اشیا، با شبیه‌ساز اگر سخت‌افزار ندارید
 - **معادل دانشگاهی:** سیستم‌های نهفته و بی‌درنگ · آزمایشگاه ریزپردازنده
@@ -151,7 +159,7 @@
 | [IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners) (Microsoft) | دوره | 🟢 MIT |
 | [مستندات MicroPython](https://docs.micropython.org/) | مستندات | 🟢 MIT |
 
-### ۰۹ · سیستم‌های توزیع‌شده و پردازش موازی (`distributed-systems`)
+### ۰۹ · Distributed Systems & Parallel Computing (`distributed-systems`)
 
 - **سرفصل‌ها:** برنامه‌نویسی موازی و همروند در پایتون (thread، multiprocessing، asyncio) · ساعت‌ها و ترتیب رویدادها · تکثیر و سازگاری · اجماع (Raft) · MapReduce و پردازش داده‌های بزرگ · طراحی سیستم‌های مقیاس‌پذیر
 - **معادل دانشگاهی:** سیستم‌های توزیع‌شده · پردازش موازی
@@ -166,7 +174,7 @@
 
 ## 💻 نرم‌افزار
 
-### ۱۰ · مهندسی نرم‌افزار (`software-engineering`)
+### ۱۰ · Software Engineering (`software-engineering`)
 
 - **سرفصل‌ها:** شیءگرایی و اصول SOLID · الگوهای طراحی · کد تمیز و بازآرایی · تست خودکار و TDD · تحلیل نیازمندی و UML · روش‌های چابک (Scrum) · معماری نرم‌افزار
 - **معادل دانشگاهی:** مهندسی نرم‌افزار ۱ و ۲ · برنامه‌سازی پیشرفته
@@ -178,7 +186,7 @@
 | [Refactoring.Guru](https://refactoring.guru/) | سایت آموزشی | 🔴 |
 | [مستندات pytest](https://docs.pytest.org/) | مستندات | 🟢 MIT |
 
-### ۱۱ · پایگاه داده (`databases`)
+### ۱۱ · Databases (`databases`)
 
 - **سرفصل‌ها:** مدل رابطه‌ای · SQL با SQLite · طراحی و نرمال‌سازی · شاخص و بهینه‌سازی پرس‌وجو · تراکنش و همروندی · پایگاه‌های NoSQL · ORM
 - **معادل دانشگاهی:** پایگاه داده‌ها
@@ -190,7 +198,7 @@
 | [CMU 15-445](https://15445.courses.cs.cmu.edu/) | دوره | 🔴 |
 | Database System Concepts (Silberschatz) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
 
-### ۱۲ · توسعه‌ی وب (`web-development`)
+### ۱۲ · Web Development (`web-development`)
 
 - **سرفصل‌ها:** اینترنت و HTTP · HTML و CSS · JavaScript · بک‌اند با پایتون (FastAPI و Django) · طراحی REST API · احراز هویت و امنیت وب · استقرار
 - **معادل دانشگاهی:** برنامه‌سازی وب (اختیاری)
@@ -203,7 +211,7 @@
 | [Eloquent JavaScript](https://eloquentjavascript.net/) | کتاب | 🟡 CC BY-NC 3.0 |
 | [مستندات FastAPI](https://fastapi.tiangolo.com/) | مستندات | 🟢 MIT |
 
-### ۱۳ · DevOps و رایانش ابری (`devops-cloud`)
+### ۱۳ · DevOps & Cloud (`devops-cloud`)
 
 - **سرفصل‌ها:** لینوکس سرور و SSH · Docker · CI/CD با GitHub Actions · مقدمه‌ی Kubernetes · پایش و لاگ · زیرساخت به‌عنوان کد · سرویس‌های ابری در دسترس از ایران
 - **معادل دانشگاهی:** ندارد
@@ -219,7 +227,7 @@
 
 ## 🤖 داده و هوش مصنوعی
 
-### ۱۴ · علم داده (`data-science`)
+### ۱۴ · Data Science (`data-science`)
 
 - **سرفصل‌ها:** NumPy · pandas · مصورسازی (Matplotlib و Seaborn) · پاک‌سازی و آماده‌سازی داده · آمار کاربردی و آزمون فرض · تحلیل اکتشافی با داده‌های ایرانی
 - **معادل دانشگاهی:** داده‌کاوی (اختیاری)
@@ -231,7 +239,7 @@
 | [Think Stats](https://allendowney.github.io/ThinkStats/) (ویرایش ۳) | کتاب | 🟡 CC BY-NC-SA 4.0 |
 | [مستندات pandas](https://pandas.pydata.org/docs/) | مستندات | 🟢 BSD-3 |
 
-### ۱۵ · هوش مصنوعی کلاسیک (`artificial-intelligence`)
+### ۱۵ · Artificial Intelligence (`artificial-intelligence`)
 
 - **سرفصل‌ها:** عامل‌های هوشمند · جست‌وجوی ناآگاهانه و آگاهانه (A*) · بازی‌ها و Minimax · مسائل ارضای محدودیت (CSP) · منطق و استنتاج · استدلال احتمالاتی و شبکه‌های بیزی
 - **معادل دانشگاهی:** هوش مصنوعی
@@ -242,7 +250,7 @@
 | [aima-python](https://github.com/aimacode/aima-python) | کد و نوت‌بوک | 🟢 MIT |
 | [Berkeley CS188](https://inst.eecs.berkeley.edu/~cs188/) | دوره | 🔴 |
 
-### ۱۶ · یادگیری ماشین (`machine-learning`)
+### ۱۶ · Machine Learning (`machine-learning`)
 
 - **سرفصل‌ها:** رگرسیون · طبقه‌بندی · درخت تصمیم و جنگل تصادفی · SVM · خوشه‌بندی و کاهش ابعاد · ارزیابی مدل و بیش‌برازش · پروژه‌ی پایانی
 - **معادل دانشگاهی:** یادگیری ماشین
@@ -253,7 +261,7 @@
 | [راهنمای scikit-learn](https://scikit-learn.org/stable/user_guide.html) | مستندات | 🟢 BSD-3 |
 | [ISLP](https://www.statlearning.com/) | کتاب | 🔴 رایگان برای مطالعه |
 
-### ۱۷ · یادگیری عمیق (`deep-learning`)
+### ۱۷ · Deep Learning (`deep-learning`)
 
 - **سرفصل‌ها:** شبکه‌ی عصبی از صفر با NumPy · PyTorch · شبکه‌های کانولوشنی · شبکه‌های بازگشتی · سازوکار توجه و ترنسفورمر · مدل‌های مولد
 - **معادل دانشگاهی:** یادگیری عمیق
@@ -265,7 +273,7 @@
 | [Understanding Deep Learning](https://udlbook.github.io/udlbook/) | کتاب | 🔴 رایگان برای مطالعه |
 | [آموزش‌های PyTorch](https://pytorch.org/tutorials/) | مستندات | 🟢 BSD-3 |
 
-### ۱۸ · پردازش زبان طبیعی فارسی و مدل‌های زبانی بزرگ (`nlp-llm`)
+### ۱۸ · Persian NLP & LLMs (`nlp-llm`)
 
 - **سرفصل‌ها:** پیش‌پردازش متن فارسی (نرمال‌سازی، نیم‌فاصله، توکن‌سازی) · بازنمایی کلمات · طبقه‌بندی متن فارسی · ترنسفورمرها و ParsBERT · مدل‌های زبانی بزرگ و پرامپت‌نویسی · RAG و عامل‌ها
 - **معادل دانشگاهی:** پردازش زبان طبیعی
@@ -277,7 +285,7 @@
 | [hazm](https://github.com/roshan-research/hazm) | کتابخانه‌ی پردازش متن فارسی | 🟢 MIT |
 | [ParsBERT](https://github.com/hooshvare/parsbert) | مدل زبانی فارسی | 🟢 Apache 2.0 |
 
-### ۱۹ · بینایی کامپیوتر و پردازش تصویر (`computer-vision`)
+### ۱۹ · Computer Vision & Image Processing (`computer-vision`)
 
 - **سرفصل‌ها:** پردازش تصویر پایه با OpenCV · فیلتر و لبه‌یابی · استخراج و تطبیق ویژگی · طبقه‌بندی تصویر با CNN · تشخیص و قطعه‌بندی اشیا · نویسه‌خوانی (OCR) متن فارسی
 - **معادل دانشگاهی:** پردازش تصویر · بینایی ماشین
@@ -289,7 +297,7 @@
 | [CS231n](https://cs231n.github.io/) | جزوه | 🔴 |
 | Digital Image Processing (Gonzalez) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
 
-### ۲۰ · یادگیری تقویتی (`reinforcement-learning`)
+### ۲۰ · Reinforcement Learning (`reinforcement-learning`)
 
 - **سرفصل‌ها:** فرایند تصمیم مارکوف · برنامه‌نویسی پویا · روش‌های مونت‌کارلو و TD · Q-Learning · یادگیری تقویتی عمیق (DQN و Policy Gradient)
 - **معادل دانشگاهی:** یادگیری تقویتی (اختیاری)
@@ -304,7 +312,7 @@
 
 ## 🔐 امنیت و فناوری‌های نو
 
-### ۲۱ · امنیت سایبری و رمزنگاری (`cybersecurity`)
+### ۲۱ · Cybersecurity & Cryptography (`cybersecurity`)
 
 - **سرفصل‌ها:** مبانی امنیت (محرمانگی، صحت، دسترس‌پذیری) · رمزنگاری متقارن و نامتقارن و تابع هش · امنیت شبکه · امنیت وب (OWASP Top 10) · کدنویسی امن · مقدمه‌ی تست نفوذ و CTF، فقط در محیط قانونی و مجاز
 - **معادل دانشگاهی:** امنیت داده و شبکه · رمزنگاری
@@ -315,7 +323,7 @@
 | [The Joy of Cryptography](https://joyofcryptography.com/) | کتاب | 🔴 CC BY-NC-ND |
 | [picoCTF](https://picoctf.org/)، [OverTheWire](https://overthewire.org/wargames/) و [CryptoHack](https://cryptohack.org/) | تمرین قانونی | — |
 
-### ۲۲ · بلاکچین و رمزارزها (`blockchain`)
+### ۲۲ · Blockchain & Cryptocurrency (`blockchain`)
 
 - **سرفصل‌ها:** تابع هش و امضای دیجیتال · ساختن یک بلاکچین ساده با پایتون · اجماع (PoW و PoS) · بیت‌کوین: تراکنش، UTXO و کیف پول · اتریوم و قرارداد هوشمند (Solidity) · کاربردها، محدودیت‌ها و امنیت
 - **معادل دانشگاهی:** ندارد (در برخی دانشگاه‌ها درس اختیاری)
@@ -328,7 +336,7 @@
 | [مستندات توسعه‌دهندگان اتریوم](https://ethereum.org/developers/docs/) | مستندات | — |
 | [Bitcoin and Cryptocurrency Technologies](https://bitcoinbook.cs.princeton.edu/) (پرینستون) | کتاب | 🔴 |
 
-### ۲۳ · رایانش کوانتومی (`quantum-computing`)
+### ۲۳ · Quantum Computing (`quantum-computing`)
 
 - **سرفصل‌ها:** مرور جبر خطی و اعداد مختلط · کیوبیت، برهم‌نهی و درهم‌تنیدگی · گیت‌ها و مدارهای کوانتومی · الگوریتم‌ها (Deutsch–Jozsa، Grover، Shor) · شبیه‌سازی با Qiskit روی سیستم شخصی
 - **معادل دانشگاهی:** ندارد (اختیاری)
@@ -340,7 +348,7 @@
 | [Quantum Country](https://quantum.country/) | مقاله‌ی تعاملی | 🔴 |
 | Quantum Computation and Quantum Information (Nielsen و Chuang) | کتاب مرجع | 🔴 کپی‌رایت |
 
-### ۲۴ · گرافیک کامپیوتری (`computer-graphics`)
+### ۲۴ · Computer Graphics (`computer-graphics`)
 
 - **سرفصل‌ها:** تبدیل‌های هندسی و مختصات همگن · رسترسازی · رهگیری پرتو (Ray Tracing) · نور و سایه‌زنی · مقدمه‌ی OpenGL و WebGL
 - **معادل دانشگاهی:** گرافیک کامپیوتری
@@ -355,7 +363,7 @@
 
 ## 🧑‍💼 حرفه‌ای
 
-### ۲۵ · مسیر شغلی، پورتفولیو و مشارکت در متن‌باز (`career`)
+### ۲۵ · Career، Portfolio و Open Source (`career`)
 
 - **سرفصل‌ها:** ساختن پورتفولیو در GitHub · رزومه و پروفایل حرفه‌ای · مصاحبه‌ی فنی و حل مسئله · مشارکت در پروژه‌های متن‌باز · کار تیمی و بازبینی کد · کار آزاد و دورکاری از ایران
 - **معادل دانشگاهی:** کارآموزی

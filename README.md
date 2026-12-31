@@ -2,42 +2,25 @@
 
 <div dir="rtl">
 
-# نقشهٔ راه · مهندسی کامپیوتر به فارسی
+# نقشهٔ راه خودآموز مهندسی کامپیوتر
 
-این فهرست برای انتخاب مسیر **خودآموز** است. دو مسیر نخست منتشر شده‌اند؛ ۲۴ مسیر دیگر برنامهٔ توسعه‌اند. برای شروع نیازی به دانستن همهٔ پیش‌نیازهای یک رشته ندارید. یک درس کوتاه بخوانید، مثالش را اجرا کنید و نتیجهٔ یک تغییر را توضیح بدهید.
+سه مسیر منتشر شده‌اند و ۲۳ موضوع دیگر در برنامه‌اند. **هر مسیر مستقل است.** اگر تازه‌کارید، از اولین Notebook همان مسیر شروع کنید. اگر با برنامه‌نویسی آشنایید، فصل‌های مورد نیاز یا آزمون آن‌ها را از فهرست انتخاب کنید. آموزش‌ها فارسی‌اند و اصطلاحات کامپیوتری به زبان اصلی می‌مانند.
 
-## همین امروز شروع کنید
+| مسیر | درس | سؤال | تمرین | آزمون فصل | دسترسی |
+|---|---|---|---|---|---|
+|۰۰ · **[Git و GitHub](https://jozveh-ce.github.io/git-github/)**|۱۵|۱۰۰|۶۰|۶|[شروع](https://jozveh-ce.github.io/git-github/01-git-basics/01-what-is-git.html) · [Notebook](https://jozveh-ce.github.io/git-github/downloads/git-github-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/git-github/downloads/git-github-offline.zip) · [GitHub](https://github.com/jozveh-ce/git-github)|
+|۰۱ · **[Python و AI](https://jozveh-ce.github.io/python/)**|۴۴|۲۶۴|۱۷۶|۱۱|[شروع](https://jozveh-ce.github.io/python/01-first-steps/01-hello.html) · [Notebook](https://jozveh-ce.github.io/python/downloads/python-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/python/downloads/python-offline.zip) · [GitHub](https://github.com/jozveh-ce/python)|
+|۰۶ · **[Linux و Bash](https://jozveh-ce.github.io/operating-systems/)**|۲۱|۱۳۳|۸۴|۷|[شروع](https://jozveh-ce.github.io/operating-systems/01-terminal/01-terminal.html) · [Notebook](https://jozveh-ce.github.io/operating-systems/downloads/operating-systems-lessons.zip) · [آفلاین](https://jozveh-ce.github.io/operating-systems/downloads/operating-systems-offline.zip) · [GitHub](https://github.com/jozveh-ce/operating-systems)|
 
-- **[گیت و گیت‌هاب](https://jozveh-ce.github.io/git-github/)** — ۱۵ درس، ۷۶ پرسش و ۴۵ تمرین. [اولین کامیت](https://jozveh-ce.github.io/git-github/01-git-basics/01-what-is-git.html) · [نسخهٔ آفلاین](https://jozveh-ce.github.io/git-github/downloads/git-github-offline.zip) · [برگهٔ چاپی](https://jozveh-ce.github.io/git-github/cheatsheet/git-github-cheatsheet-fa.pdf)
-- **[پایتون از صفر تا پروژه‌های هوش مصنوعی](https://jozveh-ce.github.io/python/)** — ۴۴ درس، ۲۲۰ پرسش و ۱۳۲ تمرین. [چاپ و ورودی](https://jozveh-ce.github.io/python/01-first-steps/01-hello.html) · [شروع داده و هوش مصنوعی](https://jozveh-ce.github.io/python/08-numerics/01-arrays.html) · [نسخهٔ آفلاین](https://jozveh-ce.github.io/python/downloads/python-offline.zip) · [برگهٔ چاپی](https://jozveh-ce.github.io/python/cheatsheet/python-cheatsheet-fa.pdf)
+[برنامهٔ مطالعهٔ Git](https://github.com/jozveh-ce/git-github/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ Python](https://github.com/jozveh-ce/python/blob/main/STUDY.md) · [برنامهٔ مطالعهٔ Linux](https://github.com/jozveh-ce/operating-systems/blob/main/STUDY.md)
 
-برای خواندن و آزمون از وبگاه با زمینهٔ تیره یا روشن استفاده کنید. اگر می‌خواهید کد بنویسید، بستهٔ کامل هر دوره را بگیرید و در جوپیتر اجرا کنید. هدف درس‌ها توضیح فارسی با مثال مستقل و پیوند به منابع معتبر است. دسترسی رایگان به درس‌ها به معنی آزاد بودن بازنشر همهٔ کتاب‌های مرجع نیست.
+- برای شروع کدنویسی [درس print و input](https://jozveh-ce.github.io/python/01-first-steps/01-hello.html) را ببینید. برای کار تیمی، ابتدا [یک Commit بسازید](https://jozveh-ce.github.io/git-github/01-git-basics/01-what-is-git.html).
+- برای AI، چهار فصل انتهای مسیر Python از [NumPy](https://jozveh-ce.github.io/python/08-numerics/01-arrays.html) شروع می‌شوند و مبانی پردازش داده، scikit-learn و PyTorch را پوشش می‌دهند.
+- مسیر Linux از [Terminal](https://jozveh-ce.github.io/operating-systems/01-terminal/01-terminal.html) تا یک گزارش‌ساز Bash پیش می‌رود. از [Linux Basics for Hackers ویرایش دوم و منابع رسمی](https://github.com/jozveh-ce/operating-systems/blob/main/SOURCES.md) برای بخش‌های مرتبط استفاده شده است.
 
-## 🧱 ساختار
+## ساختار پروژه
 
-- هر **مسیر** (مثلاً شبکه یا یادگیری ماشین) یک **مخزن جدا**ست.
-- هر مسیر چند **بخش** دارد (هر بخش یک پوشه) و هر بخش چند **درس** (هر درس یک نوت‌بوک).
-- همین مخزن (`roadmap`) نقشه‌ی کل پروژه، استاندارد درس‌ها، واژه‌نامه و قالب نوت‌بوک را نگه می‌دارد.
-
-</div>
-
-```text
-jozveh-ce/
-├── .github/            organization profile + default contributing guide
-├── roadmap/            this repo: curriculum, lesson standard, glossary, template
-├── git-github/         track 00
-│   ├── README.md       syllabus, setup, references
-│   ├── requirements.txt
-│   └── lessons/
-│       ├── 01-git-basics/
-│       │   ├── 01-what-is-git.ipynb
-│       │   └── 02-...ipynb
-│       └── 02-github-basics/
-├── python/             track 01
-└── ...                 one repository per track
-```
-
-<div dir="rtl">
+برای هر حوزه یک Repository مستقل، برای هر فصل یک Directory و برای هر درس یک Notebook، همراه با مستندات، ابزارهای تمرین و سایت مبتنی بر GitHub Pages در نظر گرفته شده است.
 
 ## 📚 مسیرها
 
@@ -48,93 +31,82 @@ jozveh-ce/
 | # | مسیر | مخزن | وضعیت |
 |---|---|---|---|
 | ۰۰ | Git و GitHub | [`git-github`](https://github.com/jozveh-ce/git-github) | ✅ ۱۵ درس |
-| ۰۱ | پایتون و مقدمهٔ هوش مصنوعی | [`python`](https://github.com/jozveh-ce/python) | ✅ ۴۴ درس |
-| ۰۲ | ریاضیات برای کامپیوتر | `math-for-cs` | 🗓️ |
-| ۰۳ | ساختمان داده و الگوریتم | `dsa` | 🗓️ |
-| ۰۴ | نظریه‌ی محاسبات و کامپایلر | `theory-and-compilers` | 🗓️ |
+| ۰۱ | Python و ورود به AI | [`python`](https://github.com/jozveh-ce/python) | ✅ ۴۴ درس |
+| ۰۲ | Math for Computer Engineering | `math-for-cs` | 🗓️ |
+| ۰۳ | Data Structures & Algorithms | `dsa` | 🗓️ |
+| ۰۴ | Theory of Computation & Compilers | `theory-and-compilers` | 🗓️ |
 
-### 🔌 سخت‌افزار و سیستم
+### 🔌 Hardware و Systems
 
 | # | مسیر | مخزن | وضعیت |
 |---|---|---|---|
-| ۰۵ | مدار منطقی و معماری کامپیوتر | `computer-hardware` | 🗓️ |
-| ۰۶ | سیستم‌عامل و لینوکس | `operating-systems` | 🗓️ اولویت بعدی |
-| ۰۷ | شبکه‌های کامپیوتری | `computer-networks` | 🗓️ |
-| ۰۸ | سیستم‌های نهفته و اینترنت اشیا | `embedded-iot` | 🗓️ |
-| ۰۹ | سیستم‌های توزیع‌شده و پردازش موازی | `distributed-systems` | 🗓️ |
+| ۰۵ | Digital Logic & Computer Architecture | `computer-hardware` | 🗓️ |
+| ۰۶ | Linux و Bash · مبانی OS | [`operating-systems`](https://github.com/jozveh-ce/operating-systems) | ✅ ۲۱ درس عملی |
+| ۰۷ | Computer Networks | `computer-networks` | 🗓️ |
+| ۰۸ | Embedded Systems & IoT | `embedded-iot` | 🗓️ |
+| ۰۹ | Distributed Systems & Parallel Computing | `distributed-systems` | 🗓️ |
 
 ### 💻 نرم‌افزار
 
 | # | مسیر | مخزن | وضعیت |
 |---|---|---|---|
-| ۱۰ | مهندسی نرم‌افزار | `software-engineering` | 🗓️ |
-| ۱۱ | پایگاه داده | `databases` | 🗓️ |
-| ۱۲ | توسعه‌ی وب | `web-development` | 🗓️ |
-| ۱۳ | DevOps و رایانش ابری | `devops-cloud` | 🗓️ |
+| ۱۰ | Software Engineering | `software-engineering` | 🗓️ |
+| ۱۱ | Databases | `databases` | 🗓️ |
+| ۱۲ | Web Development | `web-development` | 🗓️ |
+| ۱۳ | DevOps & Cloud | `devops-cloud` | 🗓️ |
 
-### 🤖 داده و هوش مصنوعی
+### 🤖 داده و AI
 
 | # | مسیر | مخزن | وضعیت |
 |---|---|---|---|
-| ۱۴ | علم داده | `data-science` | 🗓️ |
-| ۱۵ | هوش مصنوعی (کلاسیک) | `artificial-intelligence` | 🗓️ |
-| ۱۶ | یادگیری ماشین | `machine-learning` | 🗓️ |
-| ۱۷ | یادگیری عمیق | `deep-learning` | 🗓️ |
-| ۱۸ | پردازش زبان طبیعی فارسی و مدل‌های زبانی بزرگ | `nlp-llm` | 🗓️ |
-| ۱۹ | بینایی کامپیوتر و پردازش تصویر | `computer-vision` | 🗓️ |
-| ۲۰ | یادگیری تقویتی | `reinforcement-learning` | 🗓️ |
+| ۱۴ | Data Science | `data-science` | 🗓️ |
+| ۱۵ | Artificial Intelligence | `artificial-intelligence` | 🗓️ |
+| ۱۶ | Machine Learning | `machine-learning` | 🗓️ |
+| ۱۷ | Deep Learning | `deep-learning` | 🗓️ |
+| ۱۸ | Persian NLP & LLMs | `nlp-llm` | 🗓️ |
+| ۱۹ | Computer Vision & Image Processing | `computer-vision` | 🗓️ |
+| ۲۰ | Reinforcement Learning | `reinforcement-learning` | 🗓️ |
 
 ### 🔐 امنیت و فناوری‌های نو
 
 | # | مسیر | مخزن | وضعیت |
 |---|---|---|---|
-| ۲۱ | امنیت سایبری و رمزنگاری | `cybersecurity` | 🗓️ |
-| ۲۲ | بلاکچین و رمزارزها | `blockchain` | 🗓️ |
-| ۲۳ | رایانش کوانتومی | `quantum-computing` | 🗓️ |
-| ۲۴ | گرافیک کامپیوتری | `computer-graphics` | 🗓️ |
+| ۲۱ | Cybersecurity & Cryptography | `cybersecurity` | 🗓️ |
+| ۲۲ | Blockchain & Cryptocurrency | `blockchain` | 🗓️ |
+| ۲۳ | Quantum Computing | `quantum-computing` | 🗓️ |
+| ۲۴ | Computer Graphics | `computer-graphics` | 🗓️ |
 
 ### 🧑‍💼 حرفه‌ای
 
 | # | مسیر | مخزن | وضعیت |
 |---|---|---|---|
-| ۲۵ | مسیر شغلی، پورتفولیو و مشارکت در متن‌باز | `career` | 🗓️ |
+| ۲۵ | Career، Portfolio و Open Source | `career` | 🗓️ |
 
 ## 🧭 مسیرهای پیشنهادی یادگیری
 
 | هدف | ترتیب پیشنهادی |
 |---|---|
 | 🌱 پایه (برای همه) | ۰۰ ← ۰۱ ← ۰۲ ← ۰۳ |
-| 🤖 هوش مصنوعی | پایه ← ۱۴ ← ۱۵ ← ۱۶ ← ۱۷ ← (۱۸ یا ۱۹ یا ۲۰) |
-| 🌐 شبکه و امنیت | پایه ← ۰۶ ← ۰۷ ← ۲۱ ← ۱۳ |
-| 💻 نرم‌افزار و وب | پایه ← ۱۰ ← ۱۱ ← ۱۲ ← ۱۳ |
-| 🔌 سخت‌افزار و نهفته | پایه ← ۰۵ ← ۰۶ ← ۰۸ |
-| ⛓️ بلاکچین | پایه ← ۰۷ ← ۲۱ ← ۲۲ |
+| 🤖 AI | پایه ← ۱۴ ← ۱۵ ← ۱۶ ← ۱۷ ← (۱۸ یا ۱۹ یا ۲۰) |
+| 🌐 Networks و Security | پایه ← ۰۶ ← ۰۷ ← ۲۱ ← ۱۳ |
+| 💻 Software و Web | پایه ← ۱۰ ← ۱۱ ← ۱۲ ← ۱۳ |
+| 🔌 Hardware و Embedded Systems | پایه ← ۰۵ ← ۰۶ ← ۰۸ |
+| ⛓️ Blockchain | پایه ← ۰۷ ← ۲۱ ← ۲۲ |
 | 🎓 دروس هسته‌ی کارشناسی مهندسی کامپیوتر | ۰۲ ← ۰۳ ← ۰۴ ← ۰۵ ← ۰۶ ← ۰۷ ← ۱۱ ← ۱۵ |
 
-## 🚀 چطور از درس‌ها استفاده کنم؟
+## راه‌اندازی و ارزیابی
 
-۱. روی نام مسیر منتشرشده بزنید. اگر موضوع مشخصی می‌خواهید از جست‌وجو استفاده کنید. برای مطالعهٔ کم‌اتصال، بستهٔ آفلاین را استخراج و صفحهٔ `index.html` را باز کنید.
+برای خواندن بدون نصب از سایت یا ZIP آفلاین هر مسیر استفاده کنید. برای اجرای واقعی، تمام Notebookها، ابزار مشترک و پروژه‌ها را با ساختار اصلی نگه دارید. [نصب Git](https://jozveh-ce.github.io/git-github/#setup) · [نصب Python](https://jozveh-ce.github.io/python/#setup) · [آماده‌سازی Linux](https://jozveh-ce.github.io/operating-systems/#setup)
 
-۲. برای تغییر کد، از روی وبگاه هر مسیر «دانلود دوره» را بگیرید. دانلود تکی نوت‌بوک، شکل‌ها و کد مشترک تصحیح را همراه خود نمی‌آورد. [راهنمای راه‌اندازی گیت](https://jozveh-ce.github.io/git-github/#setup) و [راهنمای راه‌اندازی پایتون](https://jozveh-ce.github.io/python/#setup) برای ویندوز، مک و لینوکس نوشته شده‌اند. برای دانلود بستهٔ پایتون، نصب Git لازم نیست.
+- [x] اجرای درس‌های سه مسیر در Kernel مستقل، تمرین دارای Test در هر درس، آزمون فصل و بررسی ساختار بسته.
+- [x] سایت با تم تیره و روشن، محتوای آفلاین، PDF، منابع و Glossary فنی به زبان اصلی.
+- [x] Workflow مجزا برای CI و Workflow انتشار Pages. نسخهٔ آموزشی بدون اجرای کد در مرورگر قابل مطالعه است.
+- [ ] بازبینی انسانی مستقل و دریافت بازخورد از دانشجوها؛ انتخاب مسیر بعدی پس از بازخورد.
 
-۳. پس از نصب وابستگی‌ها، تمرین‌های محلی را در **JupyterLab** یا **VS Code** با افزونهٔ Jupyter و هستهٔ درست، از بالا به پایین اجرا کنید. بعد از هر درس خودآزمایی و تمرین‌ها را انجام دهید. [نمونهٔ برنامهٔ مطالعه با معیار پایان هر فصل](https://github.com/jozveh-ce/python/blob/main/STUDY.md).
+## مشارکت و منابع
 
-## 🤝 مشارکت
+[استاندارد نوشتن درس](LESSON_GUIDE.md) · [Glossary](GLOSSARY.md) · [قالب درس](templates/lesson-template.ipynb) · [منابع سرفصل‌ها](CURRICULUM.md)
 
-- [LESSON_GUIDE.md](LESSON_GUIDE.md): استاندارد نوشتن درس‌ها (ساختار، نگارش، کد، منابع و مجوزها، تولید با هوش مصنوعی)
-- [GLOSSARY.md](GLOSSARY.md): واژه‌نامه‌ی یکسان اصطلاحات
-- [templates/lesson-template.ipynb](templates/lesson-template.ipynb): قالب آماده‌ی هر درس
-
-## 🛣️ برنامهٔ ساخت
-
-- [x] چارچوب درس، واژه‌نامه، الگو و دو مسیر آموزشی مستقل
-- [x] انتشار وبگاه تیره و روشن از نوت‌بوک‌ها، همراه با آزمون، نسخهٔ چاپی و بستهٔ آفلاین
-- [x] اجرای محلی نوت‌بوک‌های دو مسیر در هستهٔ جوپیتر و بررسی خودکار ساختار و کلید پرسش‌ها
-- [ ] بازبینی انسانی درس‌ها و گسترش آزمون‌های مداوم در محیط جداگانه
-- [ ] مسیر بعدی: آموزش لینوکس از صفر؛ بخش عملی مسیر ۰۶. انتخاب مسیرهای بعدی پس از آن.
-
-## 📜 مجوز
-
-متن‌ها تحت [CC BY-SA 4.0](LICENSE) و کدها تحت [MIT](LICENSE-CODE) منتشر می‌شوند. منابع دیگران مجوز خودشان را دارند؛ جزئیات در [CURRICULUM.md](CURRICULUM.md).
+محتوای تألیفی پروژه با [CC BY-SA 4.0](LICENSE) و مثال‌های کدنویسی با [MIT](LICENSE-CODE) منتشر می‌شوند. منابع و داده‌های دیگران تابع مجوز اصلی خود هستند.
 
 </div>
