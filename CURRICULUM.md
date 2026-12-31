@@ -32,7 +32,8 @@
 
 ### ۰۰ · Git و GitHub (`git-github`)
 
-- **سرفصل‌ها:** مبانی گیت (کامیت، تاریخچه، برگشت) · GitHub (remote، push، pull، README و Markdown) · شاخه، ادغام و حل تعارض · همکاری (Fork، Pull Request، Issue، بازبینی کد) · GitHub Actions، Pages و Releases · متن‌باز، مجوزها و درون گیت
+- **سرفصل‌ها:** مبانی گیت (کامیت، تاریخچه، برگشت) · GitHub (remote، push، pull، README و Markdown) · شاخه، ادغام و حل تعارض · همکاری (Fork، Pull Request، Issue، بازبینی کد) · GitHub Actions، Pages و Releases · متن‌باز، مجوزها، درون گیت و جعبه‌ابزار حرفه‌ای (stash، cherry-pick، bisect، reflog، hook)
+- **وضعیت:** ✅ کامل؛ ۱۵ درس در ۶ بخش ([سرفصل کامل](https://github.com/jozveh-ce/git-github#readme))
 - **معادل دانشگاهی:** ندارد؛ مهارت پایه برای همه‌ی درس‌ها و پروژه‌ها
 
 | منبع | نوع | مجوز |
