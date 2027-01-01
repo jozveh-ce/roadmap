@@ -256,14 +256,20 @@
 
 ### ۱۵ · Artificial Intelligence (`artificial-intelligence`)
 
-- **سرفصل‌ها:** عامل‌های هوشمند · جست‌وجوی ناآگاهانه و آگاهانه (A*) · بازی‌ها و Minimax · مسائل ارضای محدودیت (CSP) · منطق و استنتاج · استدلال احتمالاتی و شبکه‌های بیزی
-- **معادل دانشگاهی:** هوش مصنوعی
+- **[مطالعهٔ رایگان](https://jozveh-ce.github.io/artificial-intelligence/) · [اولین Agent](https://jozveh-ce.github.io/artificial-intelligence/01-agents/01-first-agent.html) · [Search Studio](https://jozveh-ce.github.io/artificial-intelligence/#search-studio) · [فهرست ۴۸ Notebook](https://github.com/jozveh-ce/artificial-intelligence)**
+- **مرجع اصلی:** Russell و Norvig، کتاب Artificial Intelligence: A Modern Approach، ویرایش چهارم US. [تطبیق ویرایش‌های US و Global و مرجع هر درس](https://github.com/jozveh-ce/artificial-intelligence/blob/main/SOURCES.md).
+- **سطح:** از تعریف Agent و مسئله تا یک پروژهٔ قابل اجرا. Python و Graph برای پیاده‌سازی، Probability و Linear Algebra برای بخش‌های بعدی و مشتق برای Backpropagation مفیدند. [راهنمای پیش‌نیاز و تمرین مستقل](https://github.com/jozveh-ce/artificial-intelligence/blob/main/STUDY.md).
+- **فصل‌های ۱ تا ۴:** Agent و PEAS، BFS، DFS، UCS، A* و Local Search، Minimax و Alpha-Beta، Expectimax و MCTS، Nash، CSP، MRV، AC-3 و Min-Conflicts.
+- **فصل‌های ۵ تا ۸:** Logic و Inference، FOL، STRIPS و Planning، Bayes Net، HMM، تصمیم با Utility، MDP، Bandits و Q-Learning.
+- **فصل‌های ۹ تا ۱۲:** ML و ارزیابی، EM، Backpropagation، NLP فارسی، Attention، RAG در سطح مقدماتی، Computer Vision، Robotics، اخلاق و ارزیابی خطا، [پروژهٔ Library Robot](https://github.com/jozveh-ce/artificial-intelligence/tree/main/projects/library-robot).
+- **سنجش:** دو مثال در هر درس، ۴۸ آزمایش تعاملی، ۱۲ آزمون فصل، ۱۹۲ تمرین و ۲۸۸ پرسش شامل سناریوهای فصل. پیاده‌سازی پروژهٔ Grid با یک مرجع مستقل مقایسه می‌شود. دوره مبانی AI را پوشش می‌دهد و جایگزین تخصص‌های ۱۶ تا ۲۰ نیست.
 
-| منبع | نوع | مجوز |
+| منبع | نوع | مجوز و روش استفاده |
 |---|---|---|
-| AIMA (Russell و Norvig)، [سایت کتاب](https://aima.cs.berkeley.edu/) | کتاب مرجع دانشگاهی | 🔴 کپی‌رایت |
-| [aima-python](https://github.com/aimacode/aima-python) | کد و نوت‌بوک | 🟢 MIT |
-| [Berkeley CS188](https://inst.eecs.berkeley.edu/~cs188/) | دوره | 🔴 |
+| [AIMA 4th US edition](https://aima.cs.berkeley.edu/contents.html) | رفرنس دانشگاهی | فقط ارجاع به عنوان و بخش، بدون بازنشر |
+| [aima-python](https://github.com/aimacode/aima-python) | نمونهٔ کد | MIT؛ لینک مطالعه |
+| [Berkeley CS188](https://inst.eecs.berkeley.edu/~cs188/textbook/) · [Algorithms for Decision Making](https://algorithmsbook.com/decisionmaking/) | تکمیل مباحث تصمیم و Search | ارجاع به منبع اصلی |
+| [Sutton & Barto](http://incompleteideas.net/book/the-book-2nd.html) · [Dive into Deep Learning](https://d2l.ai/) · [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | RL، Deep Learning و مدیریت ریسک | ارجاع، بدون بازنشر |
 
 ### ۱۶ · Machine Learning (`machine-learning`)
 

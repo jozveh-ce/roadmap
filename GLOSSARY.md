@@ -603,6 +603,152 @@
 |Validation|ردیف ناقص نباید در آمار پنهان شود.|[۷٫۳](https://jozveh-ce.github.io/operating-systems/07-project/03-capstone.html)|
 |Acceptance Test|انتظار را مستقل از پیاده‌سازی بسازید.|[۷٫۳](https://jozveh-ce.github.io/operating-systems/07-project/03-capstone.html)|
 
+## Artificial Intelligence · AIMA
+
+|Term|کاربرد در درس|نمونه|
+|---|---|---|
+|Ablation|تغییر کنترل‌شدهٔ یک جزء برای سنجش سهم آن|[۱۲٫۳](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/03-architecture.html)|
+|Abstention|پاسخ ندادن یا درخواست اطلاعات هنگام کمبود مدرک|[۱۰٫۴](https://jozveh-ce.github.io/artificial-intelligence/10-language/04-retrieval.html)|
+|AC-3|بازبینی صفی Arcهای متاثر از کاهش Domain|[۴٫۳](https://jozveh-ce.github.io/artificial-intelligence/04-csp/03-arc-consistency.html)|
+|Activation|تابع اعمال‌شده روی خروجی وزن‌دار هر واحد|[۱۰٫۱](https://jozveh-ce.github.io/artificial-intelligence/10-language/01-backprop.html)|
+|Actuator|بخش اجرای Action انتخاب‌شده|[۱٫۲](https://jozveh-ce.github.io/artificial-intelligence/01-agents/02-peas.html)|
+|Add List|Factهایی که با اجرا برقرار می‌شوند|[۶٫۱](https://jozveh-ce.github.io/artificial-intelligence/06-planning/01-actions.html)|
+|Admissible|از هزینهٔ واقعی بهینهٔ باقی‌مانده بالاتر نمی‌رود|[۲٫۳](https://jozveh-ce.github.io/artificial-intelligence/02-search/03-astar.html)|
+|Agent|از محیط ورودی می‌گیرد و عمل انتخاب می‌کند|[۱٫۱](https://jozveh-ce.github.io/artificial-intelligence/01-agents/01-first-agent.html)|
+|Alpha|حد پایین گزینهٔ تضمین‌شدهٔ MAX|[۳٫۲](https://jozveh-ce.github.io/artificial-intelligence/03-games/02-alpha-beta.html)|
+|Arc|یک جهت از بررسی قید دوتایی|[۴٫۳](https://jozveh-ce.github.io/artificial-intelligence/04-csp/03-arc-consistency.html)|
+|Architecture|چگونگی اتصال بخش‌های سیستم و جریان تصمیم|[۱۲٫۳](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/03-architecture.html)|
+|Arm|گزینه‌ای که با انتخابش پاداش همان را می‌بینیم|[۸٫۳](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/03-bandits.html)|
+|Assignment|مقدارهای انتخاب‌شده برای بخشی یا همهٔ متغیرها|[۴٫۱](https://jozveh-ce.github.io/artificial-intelligence/04-csp/01-model-csp.html)|
+|Backpropagation|گردآوری مشتق‌ها از انتهای گراف به ابتدا|[۱۰٫۱](https://jozveh-ce.github.io/artificial-intelligence/10-language/01-backprop.html)|
+|Backtracking|بازگشت از تصمیمی که ادامهٔ سازگار ندارد|[۴٫۲](https://jozveh-ce.github.io/artificial-intelligence/04-csp/02-backtrack.html)|
+|Baseline|راه ساده برای مقایسهٔ منصفانهٔ مدل تازه|[۹٫۱](https://jozveh-ce.github.io/artificial-intelligence/09-learning/01-evaluation.html)|
+|Bayes Net|نمودار جهت‌دار بدون چرخه همراه توزیع‌های محلی|[۷٫۲](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/02-bayes-nets.html)|
+|Belief State|جهان‌های سازگار با شواهد و عمل‌های قبلی|[۶٫۳](https://jozveh-ce.github.io/artificial-intelligence/06-planning/03-contingency.html)|
+|Bellman Backup|به‌روزرسانی ارزش با جمع پاداش و ارزش آینده|[۸٫۲](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/02-bellman.html)|
+|Best Response|بهترین پاسخ به رفتار ثابت دیگران|[۳٫۴](https://jozveh-ce.github.io/artificial-intelligence/03-games/04-equilibrium.html)|
+|Beta|حد بالا از جانب MIN|[۳٫۲](https://jozveh-ce.github.io/artificial-intelligence/03-games/02-alpha-beta.html)|
+|BFS|گسترش لایه‌به‌لایه با Queue|[۲٫۱](https://jozveh-ce.github.io/artificial-intelligence/02-search/01-frontier.html)|
+|Bigram|مدلی با اتکا به یک Token قبلی|[۱۰٫۲](https://jozveh-ce.github.io/artificial-intelligence/10-language/02-persian-nlp.html)|
+|Bounding Box|مستطیل تقریبی دور شیء در تصویر|[۱۱٫۲](https://jozveh-ce.github.io/artificial-intelligence/11-perception/02-detection.html)|
+|Chance Node|شاخه‌ها احتمال وقوع دارند|[۳٫۳](https://jozveh-ce.github.io/artificial-intelligence/03-games/03-expectimax.html)|
+|Clearance|فاصلهٔ آزاد از موانع|[۱۱٫۴](https://jozveh-ce.github.io/artificial-intelligence/11-perception/04-motion.html)|
+|Component|بخشی که ارتباطی با بخش‌های دیگر ندارد|[۴٫۴](https://jozveh-ce.github.io/artificial-intelligence/04-csp/04-min-conflicts.html)|
+|Configuration Space|فضای مکان‌ها و جهت‌های ممکن ربات با لحاظ هندسه|[۱۱٫۴](https://jozveh-ce.github.io/artificial-intelligence/11-perception/04-motion.html)|
+|Confounder|عامل مشترک اثرگذار بر تصمیم و نتیجه|[۷٫۳](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/03-sampling.html)|
+|Consistent|تخمین دو سر هر Edge با هزینهٔ همان گام سازگار است|[۲٫۳](https://jozveh-ce.github.io/artificial-intelligence/02-search/03-astar.html)|
+|Constraint|آزمون سازگاری یک یا چند انتخاب|[۴٫۱](https://jozveh-ce.github.io/artificial-intelligence/04-csp/01-model-csp.html)|
+|Contingent Plan|ادامهٔ متفاوت بر اساس مشاهدهٔ واقعی|[۶٫۳](https://jozveh-ce.github.io/artificial-intelligence/06-planning/03-contingency.html)|
+|Coverage|کسری از موارد که سیستم خودش تصمیم می‌گیرد|[۱۲٫۲](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/02-robustness.html)|
+|Critic|ارزیاب کارکرد نسبت به معیار مشخص|[۱٫۳](https://jozveh-ce.github.io/artificial-intelligence/01-agents/03-memory.html)|
+|Critical Path|زنجیرهٔ تعیین‌کنندهٔ کمترین زمان با قیود تقدم|[۶٫۴](https://jozveh-ce.github.io/artificial-intelligence/06-planning/04-schedule.html)|
+|Data Leakage|ورود اطلاعاتی که هنگام استفادهٔ واقعی نباید در اختیار مدل باشد|[۹٫۱](https://jozveh-ce.github.io/artificial-intelligence/09-learning/01-evaluation.html)|
+|Default|نتیجهٔ موقتی تا رسیدن اطلاعات مخالف|[۵٫۴](https://jozveh-ce.github.io/artificial-intelligence/05-logic/04-knowledge.html)|
+|Delete List|Factهایی که دیگر برقرار نیستند|[۶٫۱](https://jozveh-ce.github.io/artificial-intelligence/06-planning/01-actions.html)|
+|DFS|پیشروی عمقی با Stack یا فراخوانی بازگشتی|[۲٫۱](https://jozveh-ce.github.io/artificial-intelligence/02-search/01-frontier.html)|
+|Discount|وزن پاداش گام‌های بعدی|[۸٫۲](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/02-bellman.html)|
+|Distribution Shift|تفاوت داده یا رفتار محیط تازه با شرایط ارزیابی|[۱۲٫۲](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/02-robustness.html)|
+|Domain|گزینه‌های مجاز فعلی برای یک تصمیم|[۴٫۱](https://jozveh-ce.github.io/artificial-intelligence/04-csp/01-model-csp.html)|
+|Emission|احتمال خواندن Sensor با داشتن حالت جاری|[۷٫۴](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/04-filtering.html)|
+|Ensemble|ترکیب چند مدل برای پیش‌بینی نهایی|[۹٫۲](https://jozveh-ce.github.io/artificial-intelligence/09-learning/02-trees.html)|
+|Entailment|صدق نتیجه در همهٔ مدل‌های سازگار|[۵٫۱](https://jozveh-ce.github.io/artificial-intelligence/05-logic/01-entailment.html)|
+|Entropy|میزان عدم قطعیت توزیع کلاس‌ها|[۹٫۲](https://jozveh-ce.github.io/artificial-intelligence/09-learning/02-trees.html)|
+|Event|تغییری با زمان مشخص در وضعیت یک شیء|[۵٫۴](https://jozveh-ce.github.io/artificial-intelligence/05-logic/04-knowledge.html)|
+|EVPI|میزان بهبود بهترین تصمیم با اطلاعات کامل پیش از هزینه|[۸٫۱](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/01-utility.html)|
+|Expected Utility|میانگین وزن‌دار مطلوبیت پیامدهای تصمیم|[۸٫۱](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/01-utility.html)|
+|Exploration|هزینه کردن بخشی از فرصت برای شناخت گزینه‌ها|[۸٫۳](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/03-bandits.html)|
+|Factor|جدول تابعی از چند متغیر در محاسبهٔ احتمال|[۷٫۲](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/02-bayes-nets.html)|
+|False Positive Rate|نسبت مثبت کاذب به همهٔ موارد واقعاً منفی|[۱۲٫۱](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/01-fairness.html)|
+|Feature Map|پاسخ یک Filter در مکان‌های گوناگون|[۱۱٫۱](https://jozveh-ce.github.io/artificial-intelligence/11-perception/01-pixels.html)|
+|Feedback|اصلاح عمل به کمک اندازه‌گیری نتیجهٔ قبلی|[۱۱٫۴](https://jozveh-ce.github.io/artificial-intelligence/11-perception/04-motion.html)|
+|Filtering|به‌روز کردن وضعیت فعلی با شواهد تاکنون|[۷٫۴](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/04-filtering.html)|
+|Forward Chaining|توسعهٔ دانسته‌ها از Factها به پیامدها|[۵٫۲](https://jozveh-ce.github.io/artificial-intelligence/05-logic/02-proof.html)|
+|Frontier|Nodeهای منتظر بررسی|[۲٫۱](https://jozveh-ce.github.io/artificial-intelligence/02-search/01-frontier.html)|
+|Game Tree|حرکت‌ها و نوبت‌ها را در حالت‌های متوالی نشان می‌دهد|[۳٫۱](https://jozveh-ce.github.io/artificial-intelligence/03-games/01-minimax.html)|
+|Goal Test|شرطی که رسیدن به وضعیت مطلوب را می‌سنجد|[۱٫۴](https://jozveh-ce.github.io/artificial-intelligence/01-agents/04-formulation.html)|
+|Grounding|اتصال قابل بررسی هر ادعا به شواهد|[۱۰٫۴](https://jozveh-ce.github.io/artificial-intelligence/10-language/04-retrieval.html)|
+|Heuristic|تخمین هزینهٔ رسیدن به هدف|[۲٫۳](https://jozveh-ce.github.io/artificial-intelligence/02-search/03-astar.html)|
+|HTN|شکستن کار سطح بالا به زیرکار با روش‌های دامنه|[۶٫۲](https://jozveh-ce.github.io/artificial-intelligence/06-planning/02-plan-search.html)|
+|Information Gain|کاهش وزن‌دار عدم قطعیت با یک تقسیم|[۹٫۲](https://jozveh-ce.github.io/artificial-intelligence/09-learning/02-trees.html)|
+|Innovation|اختلاف مشاهدهٔ واقعی و پیش‌بینی آن|[۱۱٫۳](https://jozveh-ce.github.io/artificial-intelligence/11-perception/03-localization.html)|
+|Internal State|خلاصهٔ تاریخچه و اثر عمل‌ها|[۱٫۳](https://jozveh-ce.github.io/artificial-intelligence/01-agents/03-memory.html)|
+|Intervention|تغییر تصمیم در مدل علّی به جای شرط روی وقوع آن|[۷٫۳](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/03-sampling.html)|
+|IoU|نسبت مساحت مشترک به مساحت اجتماع|[۱۱٫۲](https://jozveh-ce.github.io/artificial-intelligence/11-perception/02-detection.html)|
+|k-NN|پیش‌بینی بر مبنای نمونه‌های نزدیک طبق فاصلهٔ انتخابی|[۹٫۳](https://jozveh-ce.github.io/artificial-intelligence/09-learning/03-predictors.html)|
+|Kalman Gain|ضریب اعمال این اختلاف در اصلاح تخمین حالت|[۱۱٫۳](https://jozveh-ce.github.io/artificial-intelligence/11-perception/03-localization.html)|
+|Kernel|وزن‌های محلی مشترک در موقعیت‌های تصویر|[۱۱٫۱](https://jozveh-ce.github.io/artificial-intelligence/11-perception/01-pixels.html)|
+|Key|بردار استفاده‌شده برای سنجش تطابق|[۱۰٫۳](https://jozveh-ce.github.io/artificial-intelligence/10-language/03-attention.html)|
+|Knowledge Base|جمله‌های مورد قبول سیستم|[۵٫۱](https://jozveh-ce.github.io/artificial-intelligence/05-logic/01-entailment.html)|
+|Latent Variable|متغیری مثل نام مسیر که ثبت نشده است|[۹٫۴](https://jozveh-ce.github.io/artificial-intelligence/09-learning/04-em.html)|
+|LCV|ترتیب مقدارها با حذف کمتر از گزینه‌های دیگران|[۴٫۲](https://jozveh-ce.github.io/artificial-intelligence/04-csp/02-backtrack.html)|
+|Learning Rate|اندازهٔ گام در جهت اصلاح وزن‌ها|[۱۰٫۱](https://jozveh-ce.github.io/artificial-intelligence/10-language/01-backprop.html)|
+|Likelihood|سازگاری مشاهده با هر فرض در مدل احتمالی|[۷٫۱](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/01-bayes.html) · [۹٫۴](https://jozveh-ce.github.io/artificial-intelligence/09-learning/04-em.html)|
+|Literal|یک گزاره یا نقیض آن|[۵٫۲](https://jozveh-ce.github.io/artificial-intelligence/05-logic/02-proof.html)|
+|Local Minimum|هیچ همسایه‌ای هزینهٔ کمتر ندارد|[۲٫۴](https://jozveh-ce.github.io/artificial-intelligence/02-search/04-local.html)|
+|Makespan|زمان پایان آخرین کار نسبت به مبدأ برنامه|[۶٫۴](https://jozveh-ce.github.io/artificial-intelligence/06-planning/04-schedule.html)|
+|Min-Conflicts|ترمیم متغیر ناسازگار با کمترین تعارض محلی|[۴٫۴](https://jozveh-ce.github.io/artificial-intelligence/04-csp/04-min-conflicts.html)|
+|Minimax|نتیجهٔ انتخاب بهینهٔ متناوب دو طرف|[۳٫۱](https://jozveh-ce.github.io/artificial-intelligence/03-games/01-minimax.html)|
+|Model|مقداری برای هر گزاره که می‌توان با آن جمله‌ها را ارزیابی کرد|[۵٫۱](https://jozveh-ce.github.io/artificial-intelligence/05-logic/01-entailment.html)|
+|Model Card|گزارش کاربرد، داده، حدود، عملکرد و مسئولیت‌ها|[۱۲٫۳](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/03-architecture.html)|
+|Monte Carlo|تقریب کمیت با اجرای تصادفی تکراری|[۷٫۳](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/03-sampling.html)|
+|MRV|اولویت به کمترین تعداد مقادیر باقیمانده|[۴٫۲](https://jozveh-ce.github.io/artificial-intelligence/04-csp/02-backtrack.html)|
+|Nash Equilibrium|هیچ انحراف یک‌طرفه سود بیشتری ندارد|[۳٫۴](https://jozveh-ce.github.io/artificial-intelligence/03-games/04-equilibrium.html)|
+|Neighborhood|پاسخ‌هایی که در یک حرکت قابل دستیابی‌اند|[۲٫۴](https://jozveh-ce.github.io/artificial-intelligence/02-search/04-local.html)|
+|NMS|کاهش کادرهای تکراری بر اساس امتیاز و هم‌پوشانی|[۱۱٫۲](https://jozveh-ce.github.io/artificial-intelligence/11-perception/02-detection.html)|
+|Observability|اطلاعات مرتبطی که واقعاً قابل تشخیص است|[۱٫۲](https://jozveh-ce.github.io/artificial-intelligence/01-agents/02-peas.html)|
+|Odometry|تخمین تغییر مکان با خواندن حرکت ربات|[۱۱٫۳](https://jozveh-ce.github.io/artificial-intelligence/11-perception/03-localization.html)|
+|Ontology|ساختار دسته‌ها و رابطه‌های دامنه|[۵٫۴](https://jozveh-ce.github.io/artificial-intelligence/05-logic/04-knowledge.html)|
+|Oracle|مرجع مستقل برای سنجش جواب Solver|[۱۲٫۴](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/04-library-robot.html)|
+|Path Cost|هزینهٔ کل حرکت‌های انجام‌شده|[۱٫۴](https://jozveh-ce.github.io/artificial-intelligence/01-agents/04-formulation.html) · [۱۲٫۴](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/04-library-robot.html)|
+|Payoff|امتیاز هر بازیکن برای یک ترکیب انتخاب|[۳٫۴](https://jozveh-ce.github.io/artificial-intelligence/03-games/04-equilibrium.html)|
+|PEAS|مشخص کردن نتیجه، محیط، ابزار عمل و ورودی|[۱٫۲](https://jozveh-ce.github.io/artificial-intelligence/01-agents/02-peas.html)|
+|Percept|اطلاعاتی که همین لحظه دریافت شده است|[۱٫۱](https://jozveh-ce.github.io/artificial-intelligence/01-agents/01-first-agent.html)|
+|Performance Measure|قاعدهٔ سنجش نتیجهٔ رفتار در محیط|[۱٫۱](https://jozveh-ce.github.io/artificial-intelligence/01-agents/01-first-agent.html)|
+|Policy|قاعدهٔ انتخاب عمل بر اساس وضعیت یا باور|[۸٫۲](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/02-bellman.html)|
+|Posterior|احتمال فرض پس از لحاظ کردن شاهد|[۷٫۱](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/01-bayes.html)|
+|Precision|سهم واقعی مثبت‌ها در میان پیش‌بینی‌های مثبت|[۱۲٫۱](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/01-fairness.html)|
+|Preconditions|شرط‌های لازم پیش از اجرای عمل|[۶٫۱](https://jozveh-ce.github.io/artificial-intelligence/06-planning/01-actions.html)|
+|Predicate|رابطه‌ای که با آرگومان‌های معین صدق می‌کند یا نمی‌کند|[۵٫۳](https://jozveh-ce.github.io/artificial-intelligence/05-logic/03-first-order.html)|
+|Prior|باور پیش از دریافت دادهٔ جدید|[۷٫۱](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/01-bayes.html)|
+|Priority Queue|خروج بر اساس کلید اولویت|[۲٫۲](https://jozveh-ce.github.io/artificial-intelligence/02-search/02-ucs.html)|
+|Progression|توسعهٔ حالت شروع با اعمال مجاز|[۶٫۲](https://jozveh-ce.github.io/artificial-intelligence/06-planning/02-plan-search.html)|
+|Pruning|حذف ادامه‌ای که نمی‌تواند ارزش ریشه را بهتر کند|[۳٫۲](https://jozveh-ce.github.io/artificial-intelligence/03-games/02-alpha-beta.html)|
+|Q-Learning|یادگیری از هدف شامل بهترین ارزش بعدی|[۸٫۴](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/04-q-learning.html)|
+|Quantifier|تعیین می‌کند برای همه یا برای دست‌کم یک مورد صحبت می‌کنیم|[۵٫۳](https://jozveh-ce.github.io/artificial-intelligence/05-logic/03-first-order.html)|
+|Query|بردار پرسش در یک موقعیت|[۱۰٫۳](https://jozveh-ce.github.io/artificial-intelligence/10-language/03-attention.html)|
+|Recall|سهم مثبت‌هایی که از بین تمام مثبت‌های واقعی پیدا شده‌اند|[۱۲٫۱](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/01-fairness.html)|
+|Regression|بررسی نیازهای پیش از عمل از سمت هدف|[۶٫۲](https://jozveh-ce.github.io/artificial-intelligence/06-planning/02-plan-search.html) · [۹٫۳](https://jozveh-ce.github.io/artificial-intelligence/09-learning/03-predictors.html)|
+|Regression Test|آزمون ثابت برای جلوگیری از بازگشت خطای قبلی|[۱۲٫۴](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/04-library-robot.html)|
+|Regret|فاصله از عملکرد معیار مرجع مثل بهترین گزینهٔ ثابت|[۸٫۳](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/03-bandits.html)|
+|Relaxation|کاهش هزینهٔ معلوم از طریق یک مسیر بهتر|[۲٫۲](https://jozveh-ce.github.io/artificial-intelligence/02-search/02-ucs.html)|
+|Replanning|ساخت برنامهٔ جدید از وضعیت اصلاح‌شده|[۶٫۳](https://jozveh-ce.github.io/artificial-intelligence/06-planning/03-contingency.html)|
+|Resolution|ترکیب دو Clause روی یک جفت مکمل|[۵٫۲](https://jozveh-ce.github.io/artificial-intelligence/05-logic/02-proof.html)|
+|Resource|امکان محدودی که کارها برای اجرا لازم دارند|[۶٫۴](https://jozveh-ce.github.io/artificial-intelligence/06-planning/04-schedule.html)|
+|Responsibility|سهم احتمالی یک جزء در توضیح یک مشاهده|[۹٫۴](https://jozveh-ce.github.io/artificial-intelligence/09-learning/04-em.html)|
+|Restart|شروع دوباره از انتسابی دیگر|[۴٫۴](https://jozveh-ce.github.io/artificial-intelligence/04-csp/04-min-conflicts.html)|
+|Retriever|انتخاب بخش‌های مرتبط از مجموعهٔ مجاز|[۱۰٫۴](https://jozveh-ce.github.io/artificial-intelligence/10-language/04-retrieval.html)|
+|Risk Aversion|ترجیح گزینهٔ قطعی نسبت به قرعهٔ هم‌میانگین|[۸٫۱](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/01-utility.html)|
+|Rollout|ادامهٔ شبیه‌سازی‌شده از یک موقعیت|[۳٫۳](https://jozveh-ce.github.io/artificial-intelligence/03-games/03-expectimax.html)|
+|SARSA|یادگیری با توجه به عمل بعدی انتخاب‌شده در رفتار|[۸٫۴](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/04-q-learning.html)|
+|Selective Risk|خطا فقط بین موارد پذیرفته‌شده برای تصمیم خودکار|[۱۲٫۲](https://jozveh-ce.github.io/artificial-intelligence/12-responsible/02-robustness.html)|
+|Sigmoid|بردن یک امتیاز حقیقی به فاصلهٔ بین صفر و یک|[۹٫۳](https://jozveh-ce.github.io/artificial-intelligence/09-learning/03-predictors.html)|
+|Simple Reflex|قاعده‌ای روی ورودی همین لحظه|[۱٫۳](https://jozveh-ce.github.io/artificial-intelligence/01-agents/03-memory.html)|
+|Smoothing|تخصیص بخشی از وزن به رخدادهای کمتر دیده‌شده|[۱۰٫۲](https://jozveh-ce.github.io/artificial-intelligence/10-language/02-persian-nlp.html)|
+|State|اطلاعات لازم برای ادامهٔ تصمیم|[۱٫۴](https://jozveh-ce.github.io/artificial-intelligence/01-agents/04-formulation.html)|
+|Stride|فاصلهٔ دو جای‌گذاری متوالی پنجره|[۱۱٫۱](https://jozveh-ce.github.io/artificial-intelligence/11-perception/01-pixels.html)|
+|Substitution|جایگذاری سازگار به جای متغیرها|[۵٫۳](https://jozveh-ce.github.io/artificial-intelligence/05-logic/03-first-order.html)|
+|Support|گزینه‌ای در همسایه که قید را برآورده می‌کند|[۴٫۳](https://jozveh-ce.github.io/artificial-intelligence/04-csp/03-arc-consistency.html)|
+|Target|کمیتی که می‌خواهیم در آینده پیش‌بینی کنیم|[۹٫۱](https://jozveh-ce.github.io/artificial-intelligence/09-learning/01-evaluation.html)|
+|TD Error|فاصلهٔ هدف نمونه‌ای از پیش‌بینی فعلی|[۸٫۴](https://jozveh-ce.github.io/artificial-intelligence/08-decisions/04-q-learning.html)|
+|Temperature|تنظیم میزان پذیرش حرکت بدتر در Annealing|[۲٫۴](https://jozveh-ce.github.io/artificial-intelligence/02-search/04-local.html)|
+|Token|واحد پردازش متن طبق قرارداد مدل|[۱۰٫۲](https://jozveh-ce.github.io/artificial-intelligence/10-language/02-persian-nlp.html)|
+|Transition|احتمال رفتن از حالت قبلی به حالت بعدی|[۷٫۴](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/04-filtering.html)|
+|UCS|اولویت با کمترین هزینهٔ طی‌شده|[۲٫۲](https://jozveh-ce.github.io/artificial-intelligence/02-search/02-ucs.html)|
+|UCT|امتیاز انتخاب با پاداش اکتشاف در درخت|[۳٫۳](https://jozveh-ce.github.io/artificial-intelligence/03-games/03-expectimax.html)|
+|Utility|امتیاز نهایی با یک دیدگاه ثابت|[۳٫۱](https://jozveh-ce.github.io/artificial-intelligence/03-games/01-minimax.html)|
+|Value|برداری که پس از وزن‌دهی در خروجی مشارکت می‌کند|[۱۰٫۳](https://jozveh-ce.github.io/artificial-intelligence/10-language/03-attention.html)|
+|Variable Elimination|حذف مرحله‌ای متغیرهای ناپیدا با ضرب و جمع|[۷٫۲](https://jozveh-ce.github.io/artificial-intelligence/07-uncertainty/02-bayes-nets.html)|
+
 ## اصطلاحات تکمیلی و مسیرهای بعدی
 
 `Staging Area (Index)` · `Pull Request` · `Data Type` · `Conditional` · `Exception` · `Library` · `Framework` · `Compiler` · `Interpreter` · `Bug` · `Debugging` · `Testing` · `Refactoring` · `API` · `Concurrency` · `Algorithm` · `Data Structure` · `Linked List` · `Stack` · `Queue` · `Graph` · `Hash Table` · `Recursion` · `Time Complexity` · `Dynamic Programming` · `Greedy Algorithm` · `Logic Gate` · `Processor (CPU)` · `Register` · `Cache` · `Instruction Set` · `Operating System` · `Thread` · `Scheduling` · `Concurrency` · `Virtual Memory` · `File System` · `Network` · `Packet` · `Router` · `Bandwidth` · `Latency` · `IP Address` · `Domain Name System (DNS)` · `Socket` · `Firewall` · `Dataset` · `Training` · `Model` · `Overfitting` · `Neural Network` · `Gradient Descent` · `Loss Function` · `Embedding` · `Large Language Model (LLM)` · `Reinforcement Learning` · `Data leakage` · `Accuracy` · `Cryptography` · `Encryption` · `Hash Function` · `Digital Signature` · `Public Key` · `Vulnerability` · `Blockchain` · `Consensus` · `Smart Contract` · `Wallet` · `Database` · `Query` · `Server` · `Client` · `Deployment` · `Container` · `Virtual Machine` · `Cloud Computing`
