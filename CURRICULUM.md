@@ -66,17 +66,25 @@
 | [CS50P](https://cs50.harvard.edu/python/) | دورهٔ تکمیلی | 🟡 CC BY-NC-SA 4.0 |
 | [کوئرا](https://quera.org/) | تمرین فارسی | پیوند به وبگاه |
 
-### ۰۲ · Math for Computer Engineering (`math-for-cs`)
+### ۰۲ · Math for Computer Engineering ([math-for-cs](https://github.com/jozveh-ce/math-for-cs))
 
-- **سرفصل‌ها:** منطق و روش‌های اثبات · مجموعه، رابطه و تابع · شمارش و ترکیبیات · نظریه‌ی گراف · احتمال و آمار · جبر خطی · حسابان و بهینه‌سازی برای یادگیری ماشین؛ همه با مصورسازی در پایتون
-- **معادل دانشگاهی:** ریاضیات گسسته · آمار و احتمال مهندسی · جبر خطی · ریاضی عمومی
+- **منتشر شده:** [۴۸ Notebook در ۱۲ فصل](https://jozveh-ce.github.io/math-for-cs/) · ۴۸ آزمایش تعاملی · ۹۶ مثال حل‌شده · ۱۹۲ تمرین · ۲۸۸ سؤال شامل ۱۲ آزمون فصل.
+- **شروع:** [چهار عمل، واحدها و زمان دانلود](https://jozveh-ce.github.io/math-for-cs/01-numbers/01-units.html) · [نسخهٔ آفلاین](https://jozveh-ce.github.io/math-for-cs/downloads/math-for-cs-offline.zip) · [برنامهٔ مطالعه](https://github.com/jozveh-ce/math-for-cs/blob/main/STUDY.md).
+- **فصل‌های ۱ تا ۴:** Binary، Float، Logic و Proof، Counting و Recurrence، Relation، Graph، Tree و DAG.
+- **فصل‌های ۵ تا ۸:** Probability، Bayes، Statistics، A/B Test، Linear Algebra، Projection، Least Squares، Eigenvector، SVD و PCA.
+- **فصل‌های ۹ تا ۱۲:** Calculus، Taylor، Gradient، Backpropagation، Optimization، Sampling، Convolution، FFT، مدار RC، Amdahl’s Law و Entropy.
+- **پروژهٔ پایانی:** [Sensor Lab](https://github.com/jozveh-ce/math-for-cs/tree/main/projects/sensor-lab) · برازش از روی Train، مقایسهٔ MAE با Baseline روی Holdout و کنترل Data Leakage.
+- **ارتباط دانشگاهی:** مبانی Discrete Mathematics، Probability & Statistics، Linear Algebra و Calculus؛ همراه با کاربردهای مقدماتی در AI، Signals و Computer Architecture.
 
-| منبع | نوع | مجوز |
+| منبع | نقش در مسیر | دسترسی |
 |---|---|---|
-| [Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) (MIT) | کتاب و دوره | 🟡 CC BY-NC-SA |
-| [OpenIntro Statistics](https://www.openintro.org/book/os/) | کتاب | 🟢 CC BY-SA 3.0 |
-| [Linear Algebra Done Right](https://linear.axler.net/) (ویرایش ۴) ⭐ ترجمه‌ی فارسی رایگان | کتاب | 🟡 CC BY-NC 4.0 |
-| [Mathematics for Machine Learning](https://mml-book.github.io/) | کتاب | 🔴 رایگان برای مطالعه |
+| [MIT 6.042J · Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/readings/) | Proof، Graph، Counting، Probability | MIT OCW · CC BY-NC-SA |
+| [OpenIntro Statistics 4e](https://www.openintro.org/book/os/) | Data، Probability، Inference و Linear Regression | CC BY-SA 3.0 |
+| [Linear Algebra Done Right 4e](https://linear.axler.net/) · [MIT 18.06](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) | Linear Algebra و Projection | به‌ترتیب CC BY-NC و CC BY-NC-SA |
+| [Mathematics for Machine Learning](https://mml-book.com/) | PCA، Vector Calculus و Optimization | ارجاع به صفحهٔ نویسندگان |
+| [OpenStax](https://openstax.org/subjects/math) · [MIT Signals and Systems](https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/) | Calculus، مدل مدار و Signals | لینک به ناشر و MIT OCW |
+
+[۲۲ مرجع و تطبیق فصل‌ها با هر درس](https://github.com/jozveh-ce/math-for-cs/blob/main/SOURCES.md) · متن، داده، تمرین و شکل‌های تألیفی؛ بدون بازنشر کتاب تجاری.
 
 ### ۰۳ · Data Structures & Algorithms (`dsa`)
 

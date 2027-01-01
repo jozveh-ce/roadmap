@@ -251,6 +251,153 @@
 |Macro F1|به هر رقم وزن یکسان بدهید: `average="macro"`|[۱۱٫۴](https://jozveh-ce.github.io/python/11-applied-ai/04-ai-project.html)|
 |Model card|محدودیت‌ها و نتیجه را ثبت کنید: `report["limitations"]`|[۱۱٫۴](https://jozveh-ce.github.io/python/11-applied-ai/04-ai-project.html)|
 
+## Math for Computer Engineering
+
+|Term|کاربرد در درس|نمونه|
+|---|---|---|
+|Absolute Error|فاصله از مقدار مرجع با همان واحد|[۱٫۴](https://jozveh-ce.github.io/math-for-cs/01-numbers/04-precision.html#math-lab)|
+|Adjacency Matrix|نمایش اتصال هر جفت با یک خانه|[۴٫۲](https://jozveh-ce.github.io/math-for-cs/04-graphs/02-graph.html#math-lab)|
+|Aliasing|یکسان شدن نمونه‌های ورودی‌های متفاوت|[۱۱٫۲](https://jozveh-ce.github.io/math-for-cs/11-signals/02-sampling.html#math-lab)|
+|Antiderivative|تابعی که مشتق آن برابر تابع موردنظر است|[۹٫۳](https://jozveh-ce.github.io/math-for-cs/09-calculus/03-integral.html#math-lab)|
+|Backpropagation|انتقال حساسیت‌ها در ترتیب معکوس Graph|[۱۰٫۲](https://jozveh-ce.github.io/math-for-cs/10-optimization/02-backprop.html#math-lab)|
+|Base Case|اولین مقدار مجاز را مستقل بررسی می‌کنیم|[۲٫۴](https://jozveh-ce.github.io/math-for-cs/02-logic/04-induction.html#math-lab)|
+|Base Rate|سهم خرابی قبل از مشاهدهٔ هشدار|[۵٫۲](https://jozveh-ce.github.io/math-for-cs/05-probability/02-bayes.html#math-lab)|
+|Bernoulli|یک آزمایش با دو نتیجه|[۵٫۴](https://jozveh-ce.github.io/math-for-cs/05-probability/04-trials.html#math-lab)|
+|Big Theta|کران بالا و پایین هم‌مرتبه برای اندازه‌های بزرگ|[۳٫۴](https://jozveh-ce.github.io/math-for-cs/03-counting/04-growth.html#math-lab)|
+|Bin|خانهٔ شماره‌دار طیف در یک فرکانس مشخص|[۱۱٫۴](https://jozveh-ce.github.io/math-for-cs/11-signals/04-fourier.html#math-lab)|
+|Binary|ارزش مکانی با پایهٔ دو|[۱٫۲](https://jozveh-ce.github.io/math-for-cs/01-numbers/02-binary.html#math-lab)|
+|Binomial|تعداد موفقیت در تعداد تلاش ثابت|[۵٫۴](https://jozveh-ce.github.io/math-for-cs/05-probability/04-trials.html#math-lab)|
+|Bit|یکی از دو حالت صفر و یک|[۱٫۱](https://jozveh-ce.github.io/math-for-cs/01-numbers/01-units.html#math-lab)|
+|Bottleneck|بخشی که بهبود نهایی را محدود می‌کند|[۱۲٫۲](https://jozveh-ce.github.io/math-for-cs/12-engineering/02-amdahl.html#math-lab)|
+|Byte|در این درس گروه هشت Bit|[۱٫۱](https://jozveh-ce.github.io/math-for-cs/01-numbers/01-units.html#math-lab)|
+|Calibration|ساخت رابطهٔ خواندن خام با مقدار مرجع|[۱۲٫۴](https://jozveh-ce.github.io/math-for-cs/12-engineering/04-sensor.html#math-lab)|
+|Carry|سهمی که به ستون بالاتر می‌رود|[۲٫۱](https://jozveh-ce.github.io/math-for-cs/02-logic/01-gates.html#math-lab)|
+|CDF|احتمال تا یک آستانه|[۶٫۲](https://jozveh-ce.github.io/math-for-cs/06-statistics/02-normal.html#math-lab)|
+|Ceiling|گردکردن به کوچک‌ترین Integer بالاتر یا برابر|[۱٫۳](https://jozveh-ce.github.io/math-for-cs/01-numbers/03-functions.html#math-lab)|
+|Chain Rule|ضرب مشتق لایه‌های تابع مرکب در نقاط درست|[۹٫۲](https://jozveh-ce.github.io/math-for-cs/09-calculus/02-derivative.html#math-lab)|
+|Combination|گروه بدون نقش و ترتیب|[۳٫۳](https://jozveh-ce.github.io/math-for-cs/03-counting/03-choose.html#math-lab)|
+|Complement|همهٔ حالت‌هایی که در رویداد ما نیستند|[۵٫۱](https://jozveh-ce.github.io/math-for-cs/05-probability/01-outcomes.html#math-lab)|
+|Complex Number|دو مؤلفهٔ حقیقی و موهومی برای نمایش اندازه و جهت|[۱۱٫۱](https://jozveh-ce.github.io/math-for-cs/11-signals/01-waves.html#math-lab)|
+|Confidence Interval|بازه‌ای از یک روش با پوشش بلندمدت مشخص|[۶٫۳](https://jozveh-ce.github.io/math-for-cs/06-statistics/03-interval.html#math-lab)|
+|Continuity|تطابق مقدار تابع و حد در نقطه|[۹٫۱](https://jozveh-ce.github.io/math-for-cs/09-calculus/01-limits.html#math-lab)|
+|Contrapositive|از نبود نتیجه، نبود فرض را نشان می‌دهیم|[۲٫۳](https://jozveh-ce.github.io/math-for-cs/02-logic/03-proof.html#math-lab)|
+|Convolution|جمع اثر نمونه‌های جابه‌جا شده و وزن‌دار|[۱۱٫۳](https://jozveh-ce.github.io/math-for-cs/11-signals/03-convolution.html#math-lab)|
+|Cosine Similarity|امتیاز جهت دو Vector غیرصفر|[۷٫۲](https://jozveh-ce.github.io/math-for-cs/07-linear/02-dot-product.html#math-lab)|
+|Counterexample|یک ورودی که ادعای همگانی را رد می‌کند|[۲٫۲](https://jozveh-ce.github.io/math-for-cs/02-logic/02-implication.html#math-lab)|
+|Covariance|علامت آن جهت تغییر همزمان دو ویژگی را توصیف می‌کند|[۸٫۴](https://jozveh-ce.github.io/math-for-cs/08-matrices/04-pca.html#math-lab)|
+|Critical Path|طولانی‌ترین زنجیرهٔ زمانی کارهای وابسته|[۴٫۴](https://jozveh-ce.github.io/math-for-cs/04-graphs/04-dag.html#math-lab)|
+|Critical Value|ضریب وابسته به مدل و سطح اطمینان|[۶٫۳](https://jozveh-ce.github.io/math-for-cs/06-statistics/03-interval.html#math-lab)|
+|Cycle|بسته شدن مسیر روی رأس شروع|[۴٫۳](https://jozveh-ce.github.io/math-for-cs/04-graphs/03-trees.html#math-lab)|
+|DAG|وابستگی جهت‌دار بدون چرخه|[۴٫۴](https://jozveh-ce.github.io/math-for-cs/04-graphs/04-dag.html#math-lab)|
+|Degree|تعداد Edgeهای متصل در Graph ساده|[۴٫۲](https://jozveh-ce.github.io/math-for-cs/04-graphs/02-graph.html#math-lab)|
+|Derivative|نرخ تغییر محلی نسبت به ورودی|[۹٫۲](https://jozveh-ce.github.io/math-for-cs/09-calculus/02-derivative.html#math-lab)|
+|Determinant|برای Matrix مربعی، صفر بودنش مانع Inverse است|[۷٫۴](https://jozveh-ce.github.io/math-for-cs/07-linear/04-solve.html#math-lab)|
+|DFT|نمایش نمونه‌ها با مؤلفه‌های چرخان گسسته|[۱۱٫۴](https://jozveh-ce.github.io/math-for-cs/11-signals/04-fourier.html#math-lab)|
+|Diagonalization|انتخاب Basisای که تبدیل را قطری نشان دهد|[۸٫۳](https://jozveh-ce.github.io/math-for-cs/08-matrices/03-eigen.html#math-lab)|
+|Direct Proof|نتیجه را از فرض‌ها گام‌به‌گام می‌سازیم|[۲٫۳](https://jozveh-ce.github.io/math-for-cs/02-logic/03-proof.html#math-lab)|
+|Dot Product|امتیاز جمع حاصل‌ضرب‌های متناظر|[۷٫۲](https://jozveh-ce.github.io/math-for-cs/07-linear/02-dot-product.html#math-lab)|
+|Eigenvalue|ضریب تغییر در آن جهت|[۸٫۳](https://jozveh-ce.github.io/math-for-cs/08-matrices/03-eigen.html#math-lab)|
+|Eigenvector|ورودی غیرصفر که خروجی مضرب همان ورودی است|[۸٫۳](https://jozveh-ce.github.io/math-for-cs/08-matrices/03-eigen.html#math-lab)|
+|Entropy|میانگین اطلاعات در همان مدل|[۱۲٫۳](https://jozveh-ce.github.io/math-for-cs/12-engineering/03-entropy.html#math-lab)|
+|Equivalence Class|همهٔ اعضای هم‌ارز یک عضو|[۴٫۱](https://jozveh-ce.github.io/math-for-cs/04-graphs/01-relations.html#math-lab)|
+|Euler Method|محاسبهٔ گام بعد با استفاده از شیب همین نقطه|[۱۲٫۱](https://jozveh-ce.github.io/math-for-cs/12-engineering/01-rc.html#math-lab)|
+|Event|گروهی از نتیجه‌ها با ویژگی موردنظر|[۵٫۱](https://jozveh-ce.github.io/math-for-cs/05-probability/01-outcomes.html#math-lab)|
+|Factorial|تعداد چیدمان همهٔ اعضای متمایز|[۳٫۳](https://jozveh-ce.github.io/math-for-cs/03-counting/03-choose.html#math-lab)|
+|False Positive|هشدار برای قطعهٔ سالم|[۵٫۲](https://jozveh-ce.github.io/math-for-cs/05-probability/02-bayes.html#math-lab)|
+|FFT|روش سریع‌تر برای محاسبهٔ DFT|[۱۱٫۴](https://jozveh-ce.github.io/math-for-cs/11-signals/04-fourier.html#math-lab)|
+|FIR|پاسخ به Impulse پس از تعداد محدودی نمونه تمام می‌شود|[۱۱٫۳](https://jozveh-ce.github.io/math-for-cs/11-signals/03-convolution.html#math-lab)|
+|Float|نمایش تقریبی با دقت محدود|[۱٫۴](https://jozveh-ce.github.io/math-for-cs/01-numbers/04-precision.html#math-lab)|
+|Forward Pass|محاسبهٔ مقادیر از ورودی به هزینه|[۱۰٫۲](https://jozveh-ce.github.io/math-for-cs/10-optimization/02-backprop.html#math-lab)|
+|Frequency|تعداد چرخه در ثانیه|[۱۱٫۱](https://jozveh-ce.github.io/math-for-cs/11-signals/01-waves.html#math-lab)|
+|Function|یک خروجی برای هر ورودی معتبر|[۱٫۳](https://jozveh-ce.github.io/math-for-cs/01-numbers/03-functions.html#math-lab)|
+|Geometric|شمارهٔ اولین تلاش موفق|[۵٫۴](https://jozveh-ce.github.io/math-for-cs/05-probability/04-trials.html#math-lab)|
+|Geometric Series|جمع جمله‌ها با نسبت ثابت|[۳٫۴](https://jozveh-ce.github.io/math-for-cs/03-counting/04-growth.html#math-lab)|
+|Gradient|حساسیت یک خروجی عددی به تمام ورودی‌ها|[۱۰٫۱](https://jozveh-ce.github.io/math-for-cs/10-optimization/01-gradient.html#math-lab)|
+|Gradient Check|مقایسهٔ مشتق تحلیلی با تقریب عددی|[۱۰٫۲](https://jozveh-ce.github.io/math-for-cs/10-optimization/02-backprop.html#math-lab)|
+|Hessian|مشتق‌های مرتبهٔ دوم در یک Matrix|[۱۰٫۳](https://jozveh-ce.github.io/math-for-cs/10-optimization/03-convexity.html#math-lab)|
+|Holdout|داده‌ای که در Fit و تنظیم مدل وارد نمی‌شود|[۱۲٫۴](https://jozveh-ce.github.io/math-for-cs/12-engineering/04-sensor.html#math-lab)|
+|Implication|تعهدی با جهت مشخص|[۲٫۲](https://jozveh-ce.github.io/math-for-cs/02-logic/02-implication.html#math-lab)|
+|Impulse Response|خروجی سیستم در برابر یک Impulse|[۱۱٫۳](https://jozveh-ce.github.io/math-for-cs/11-signals/03-convolution.html#math-lab)|
+|Inclusion–Exclusion|اصلاح سهم اعضایی که در چند گروه‌اند|[۳٫۱](https://jozveh-ce.github.io/math-for-cs/03-counting/01-sets.html#math-lab)|
+|Induction Step|از حکم برای k به حکم برای مرحلهٔ بعد می‌رسیم|[۲٫۴](https://jozveh-ce.github.io/math-for-cs/02-logic/04-induction.html#math-lab)|
+|Integral|حد انباشت مقدارهای کوچک با علامت مناسب|[۹٫۳](https://jozveh-ce.github.io/math-for-cs/09-calculus/03-integral.html#math-lab)|
+|Intersection|افرادی که هر دو شرط را دارند|[۳٫۱](https://jozveh-ce.github.io/math-for-cs/03-counting/01-sets.html#math-lab)|
+|Invariant|خاصیت اولیه‌ای که هر انتقال مجاز حفظ می‌کند|[۲٫۳](https://jozveh-ce.github.io/math-for-cs/02-logic/03-proof.html#math-lab)|
+|Jacobian|سطرهای مشتق برای چند خروجی|[۱۰٫۱](https://jozveh-ce.github.io/math-for-cs/10-optimization/01-gradient.html#math-lab)|
+|Learning Rate|اندازهٔ اثر Gradient روی گام بعد|[۱۰٫۴](https://jozveh-ce.github.io/math-for-cs/10-optimization/04-descent.html#math-lab)|
+|Least Squares|کمینه کردن مجموع مربع باقیمانده‌ها|[۸٫۲](https://jozveh-ce.github.io/math-for-cs/08-matrices/02-least-squares.html#math-lab)|
+|Limit|رفتار خروجی با نزدیک شدن ورودی|[۹٫۱](https://jozveh-ce.github.io/math-for-cs/09-calculus/01-limits.html#math-lab)|
+|Logarithm|توان لازم برای رسیدن به مقدار مورد نظر|[۱٫۳](https://jozveh-ce.github.io/math-for-cs/01-numbers/03-functions.html#math-lab)|
+|Loop Invariant|رابطه‌ای دقیق بین وضعیت و بخش پردازش‌شده|[۲٫۴](https://jozveh-ce.github.io/math-for-cs/02-logic/04-induction.html#math-lab)|
+|MAE|متوسط اندازهٔ خطا با واحد خود خروجی|[۱۲٫۴](https://jozveh-ce.github.io/math-for-cs/12-engineering/04-sensor.html#math-lab)|
+|Margin of Error|فاصلهٔ مرکز تا یک انتهای بازهٔ متقارن|[۶٫۳](https://jozveh-ce.github.io/math-for-cs/06-statistics/03-interval.html#math-lab)|
+|Matrix|جدول مستطیلی از مقادیر|[۷٫۳](https://jozveh-ce.github.io/math-for-cs/07-linear/03-matrices.html#math-lab)|
+|Median|مرکز فهرست مرتب‌شده|[۶٫۱](https://jozveh-ce.github.io/math-for-cs/06-statistics/01-sample.html#math-lab)|
+|Norm|اندازهٔ یک Vector طبق قاعدهٔ انتخابی|[۷٫۱](https://jozveh-ce.github.io/math-for-cs/07-linear/01-vectors.html#math-lab)|
+|Null Hypothesis|ادعای مبنا برای محاسبهٔ توزیع آماره|[۶٫۴](https://jozveh-ce.github.io/math-for-cs/06-statistics/04-ab-test.html#math-lab)|
+|Null Space|همهٔ ورودی‌هایی که خروجی صفر می‌سازند|[۸٫۱](https://jozveh-ce.github.io/math-for-cs/08-matrices/01-subspaces.html#math-lab)|
+|Nyquist Frequency|نصف نرخ نمونه‌برداری یکنواخت|[۱۱٫۲](https://jozveh-ce.github.io/math-for-cs/11-signals/02-sampling.html#math-lab)|
+|ODE|رابطه‌ای بین تابع یک متغیر و مشتق‌هایش|[۱۲٫۱](https://jozveh-ce.github.io/math-for-cs/12-engineering/01-rc.html#math-lab)|
+|One-sided Limit|بررسی از یک سوی نقطه|[۹٫۱](https://jozveh-ce.github.io/math-for-cs/09-calculus/01-limits.html#math-lab)|
+|Orthogonal|در این فضا Dot Product آن‌ها صفر است|[۷٫۲](https://jozveh-ce.github.io/math-for-cs/07-linear/02-dot-product.html#math-lab)|
+|Outcome|یک نتیجهٔ مشخص از آزمایش|[۵٫۱](https://jozveh-ce.github.io/math-for-cs/05-probability/01-outcomes.html#math-lab)|
+|Outlier|مشاهده‌ای دور از الگوی معمول داده‌ها|[۶٫۱](https://jozveh-ce.github.io/math-for-cs/06-statistics/01-sample.html#math-lab)|
+|Overflow|جواب ریاضی در بازهٔ نوع جا نمی‌شود|[۱٫۲](https://jozveh-ce.github.io/math-for-cs/01-numbers/02-binary.html#math-lab)|
+|Overhead|هزینهٔ اضافی اجرای روش جدید|[۱۲٫۲](https://jozveh-ce.github.io/math-for-cs/12-engineering/02-amdahl.html#math-lab)|
+|p-value|شدت ناسازگاری داده با مدل فرض‌شده را می‌سنجد|[۶٫۴](https://jozveh-ce.github.io/math-for-cs/06-statistics/04-ab-test.html#math-lab)|
+|Partial Derivative|نرخ تغییر با ثابت بودن سایر مختصات|[۱۰٫۱](https://jozveh-ce.github.io/math-for-cs/10-optimization/01-gradient.html#math-lab)|
+|Partial Order|ترتیبی که لزوماً همه را قابل مقایسه نمی‌کند|[۴٫۱](https://jozveh-ce.github.io/math-for-cs/04-graphs/01-relations.html#math-lab)|
+|Partial Sum|جمع تعداد محدودی جمله از سری|[۹٫۴](https://jozveh-ce.github.io/math-for-cs/09-calculus/04-taylor.html#math-lab)|
+|Path|گام‌های متوالی بین رأس‌ها|[۴٫۳](https://jozveh-ce.github.io/math-for-cs/04-graphs/03-trees.html#math-lab)|
+|PCA|یافتن جهت‌های عمود با بیشترین Variance به‌ترتیب|[۸٫۴](https://jozveh-ce.github.io/math-for-cs/08-matrices/04-pca.html#math-lab)|
+|PDF|ارتفاع آن چگالی است و مساحتش احتمال|[۶٫۲](https://jozveh-ce.github.io/math-for-cs/06-statistics/02-normal.html#math-lab)|
+|Permutation|انتخابی که ترتیب در آن مهم است|[۳٫۳](https://jozveh-ce.github.io/math-for-cs/03-counting/03-choose.html#math-lab)|
+|Phase|موقعیت زاویه‌ای شروع موج نسبت به مرجع|[۱۱٫۱](https://jozveh-ce.github.io/math-for-cs/11-signals/01-waves.html#math-lab)|
+|Pigeonhole Principle|کران پایین حتمی برای بزرگ‌ترین گروه|[۳٫۲](https://jozveh-ce.github.io/math-for-cs/03-counting/02-rules.html#math-lab)|
+|Pivot|ضریب راهنمای حذف در یک ستون|[۷٫۴](https://jozveh-ce.github.io/math-for-cs/07-linear/04-solve.html#math-lab)|
+|PMF|احتمال هر مقدار گسسته|[۵٫۳](https://jozveh-ce.github.io/math-for-cs/05-probability/03-moments.html#math-lab)|
+|Posterior|احتمال پس از لحاظ کردن مشاهده|[۵٫۲](https://jozveh-ce.github.io/math-for-cs/05-probability/02-bayes.html#math-lab)|
+|Power|شانس رد فرض مبنا برای یک اثر واقعی مشخص|[۶٫۴](https://jozveh-ce.github.io/math-for-cs/06-statistics/04-ab-test.html#math-lab)|
+|Prefix-free|هیچ کلمهٔ کامل، پیشوند کلمهٔ دیگری نیست|[۱۲٫۳](https://jozveh-ce.github.io/math-for-cs/12-engineering/03-entropy.html#math-lab)|
+|Product Rule|تعداد ادامه‌ها برای هر انتخاب قبلی|[۳٫۲](https://jozveh-ce.github.io/math-for-cs/03-counting/02-rules.html#math-lab)|
+|Projection|نزدیک‌ترین نقطه در فضای انتخابی با فاصلهٔ اقلیدسی؛ برگرداندن نقطه به نزدیک‌ترین وضعیت مجاز|[۸٫۲](https://jozveh-ce.github.io/math-for-cs/08-matrices/02-least-squares.html#math-lab) · [۱۰٫۴](https://jozveh-ce.github.io/math-for-cs/10-optimization/04-descent.html#math-lab)|
+|Proposition|جملهٔ دارای ارزش درست یا نادرست|[۲٫۱](https://jozveh-ce.github.io/math-for-cs/02-logic/01-gates.html#math-lab)|
+|Quantifier|مشخص می‌کند چند عضو باید شرط را داشته باشند|[۲٫۲](https://jozveh-ce.github.io/math-for-cs/02-logic/02-implication.html#math-lab)|
+|Random Variable|عدد وابسته به نتیجهٔ یک آزمایش|[۵٫۳](https://jozveh-ce.github.io/math-for-cs/05-probability/03-moments.html#math-lab)|
+|Rank|تعداد ستون‌های مستقل در یک Basis فضای ستون‌ها|[۸٫۱](https://jozveh-ce.github.io/math-for-cs/08-matrices/01-subspaces.html#math-lab)|
+|Recurrence|ارزش مسئله را با حالت کوچک‌تر می‌سازیم|[۳٫۴](https://jozveh-ce.github.io/math-for-cs/03-counting/04-growth.html#math-lab)|
+|Regularization|تغییر هزینه برای جریمه کردن مدل‌های نامطلوب|[۱۰٫۴](https://jozveh-ce.github.io/math-for-cs/10-optimization/04-descent.html#math-lab)|
+|Relation|عضویت زوج مرتب در یک قاعده|[۴٫۱](https://jozveh-ce.github.io/math-for-cs/04-graphs/01-relations.html#math-lab)|
+|Remainder|تفاوت مقدار دقیق و تقریب|[۹٫۴](https://jozveh-ce.github.io/math-for-cs/09-calculus/04-taylor.html#math-lab)|
+|Residual|اختلاف مقدار مشاهده‌شده و بازسازی‌شده؛ اختلاف مشاهده با پیش‌بینی|[۷٫۴](https://jozveh-ce.github.io/math-for-cs/07-linear/04-solve.html#math-lab) · [۸٫۲](https://jozveh-ce.github.io/math-for-cs/08-matrices/02-least-squares.html#math-lab)|
+|Riemann Sum|جمع تقریب‌های محلی روی زیر‌بازه‌ها|[۹٫۳](https://jozveh-ce.github.io/math-for-cs/09-calculus/03-integral.html#math-lab)|
+|Saddle Point|در هر همسایگی، مقادیر بالاتر و پایین‌تر دیده می‌شود|[۱۰٫۳](https://jozveh-ce.github.io/math-for-cs/10-optimization/03-convexity.html#math-lab)|
+|Sample|موارد واقعاً اندازه‌گیری‌شده|[۶٫۱](https://jozveh-ce.github.io/math-for-cs/06-statistics/01-sample.html#math-lab)|
+|Sampling|خواندن مقدار در زمان‌های مشخص|[۱۱٫۲](https://jozveh-ce.github.io/math-for-cs/11-signals/02-sampling.html#math-lab)|
+|Self-information|میزان اطلاعات یک رخداد در مدل احتمالی|[۱۲٫۳](https://jozveh-ce.github.io/math-for-cs/12-engineering/03-entropy.html#math-lab)|
+|Set|عضو تکراری فقط یک بار شمرده می‌شود|[۳٫۱](https://jozveh-ce.github.io/math-for-cs/03-counting/01-sets.html#math-lab)|
+|Shape|تعداد سطر و ستون به‌ترتیب|[۷٫۳](https://jozveh-ce.github.io/math-for-cs/07-linear/03-matrices.html#math-lab)|
+|Span|همهٔ ترکیب‌های خطی ممکن|[۸٫۱](https://jozveh-ce.github.io/math-for-cs/08-matrices/01-subspaces.html#math-lab)|
+|Speedup|نسبت زمان قبلی به زمان تازه برای کار یکسان|[۱۲٫۲](https://jozveh-ce.github.io/math-for-cs/12-engineering/02-amdahl.html#math-lab)|
+|Standard Error|انحراف معیار یک برآورد در تکرار نمونه‌گیری|[۶٫۲](https://jozveh-ce.github.io/math-for-cs/06-statistics/02-normal.html#math-lab)|
+|Stationary Point|نقطه‌ای که Gradient در آن صفر است|[۱۰٫۳](https://jozveh-ce.github.io/math-for-cs/10-optimization/03-convexity.html#math-lab)|
+|Sum Rule|جمع حالت‌های مجزا|[۳٫۲](https://jozveh-ce.github.io/math-for-cs/03-counting/02-rules.html#math-lab)|
+|SVD|تجزیهٔ Matrix به جهت‌ها و ضرایب کشیدگی|[۸٫۴](https://jozveh-ce.github.io/math-for-cs/08-matrices/04-pca.html#math-lab)|
+|Tangent|خطی که شیب محلی منحنی را دارد|[۹٫۲](https://jozveh-ce.github.io/math-for-cs/09-calculus/02-derivative.html#math-lab)|
+|Taylor Polynomial|چندجمله‌ای مطابق مشتق‌ها در یک مرکز|[۹٫۴](https://jozveh-ce.github.io/math-for-cs/09-calculus/04-taylor.html#math-lab)|
+|Throughput|مقدار دادهٔ تحویل‌شده در زمان معین|[۱٫۱](https://jozveh-ce.github.io/math-for-cs/01-numbers/01-units.html#math-lab)|
+|Time Constant|مقیاس زمانی نزدیک شدن به تعادل|[۱۲٫۱](https://jozveh-ce.github.io/math-for-cs/12-engineering/01-rc.html#math-lab)|
+|Tolerance|حد اختلاف قابل‌قبول برای این کاربرد|[۱٫۴](https://jozveh-ce.github.io/math-for-cs/01-numbers/04-precision.html#math-lab)|
+|Topological Order|هر پیش‌نیاز قبل از مصرف‌کننده|[۴٫۴](https://jozveh-ce.github.io/math-for-cs/04-graphs/04-dag.html#math-lab)|
+|Transpose|ستون‌های قبلی را سطر می‌کند|[۷٫۳](https://jozveh-ce.github.io/math-for-cs/07-linear/03-matrices.html#math-lab)|
+|Tree|اتصال کامل بدون Cycle در Graph بدون جهت|[۴٫۳](https://jozveh-ce.github.io/math-for-cs/04-graphs/03-trees.html#math-lab)|
+|Two’s Complement|خواندن الگو با وزن منفی Bit بالایی|[۱٫۲](https://jozveh-ce.github.io/math-for-cs/01-numbers/02-binary.html#math-lab)|
+|Unit Vector|طول آن طبق Norm موردنظر یک است|[۷٫۱](https://jozveh-ce.github.io/math-for-cs/07-linear/01-vectors.html#math-lab)|
+|Variance|میانگین وزن‌دار مربع فاصله‌ها از مرکز|[۵٫۳](https://jozveh-ce.github.io/math-for-cs/05-probability/03-moments.html#math-lab)|
+|Vector|مقدارهای مرتب با معنای مشخص برای هر مؤلفه|[۷٫۱](https://jozveh-ce.github.io/math-for-cs/07-linear/01-vectors.html#math-lab)|
+|Vertex|هر نقطهٔ مدل شبکه|[۴٫۲](https://jozveh-ce.github.io/math-for-cs/04-graphs/02-graph.html#math-lab)|
+|XOR|روشن بودن دقیقاً یکی از دو ورودی|[۲٫۱](https://jozveh-ce.github.io/math-for-cs/02-logic/01-gates.html#math-lab)|
+
 ## Data Structures & Algorithms
 
 اصطلاحات در این جدول به زبان اصلی‌اند. برای دیدن Trace و کد از شمارهٔ درس به نسخهٔ وب بروید.
