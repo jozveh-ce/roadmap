@@ -273,14 +273,21 @@
 
 ### ۱۶ · Machine Learning (`machine-learning`)
 
-- **سرفصل‌ها:** رگرسیون · طبقه‌بندی · درخت تصمیم و جنگل تصادفی · SVM · خوشه‌بندی و کاهش ابعاد · ارزیابی مدل و بیش‌برازش · پروژه‌ی پایانی
-- **معادل دانشگاهی:** یادگیری ماشین
+- **[مطالعهٔ رایگان](https://jozveh-ce.github.io/machine-learning/) · [تعیین سطح](https://jozveh-ce.github.io/machine-learning/#placement) · [شروع درس اول](https://jozveh-ce.github.io/machine-learning/01-start/01-problem.html) · [Notebookها](https://jozveh-ce.github.io/machine-learning/downloads/machine-learning-lessons.zip) · [بستهٔ آفلاین](https://jozveh-ce.github.io/machine-learning/downloads/machine-learning-offline.zip)**
+- **فصل‌های ۱ تا ۳:** صورت‌بندی سؤال، Baseline، Split، Leakage، بردار، احتمال و Gradient، پردازش مقادیر گمشده، Scaling و Pipeline.
+- **فصل‌های ۴ تا ۸:** Regression، بهینه‌سازی، Regularization، Classification، Calibration، انتخاب Threshold، مدل‌گزینی و Nested CV.
+- **فصل‌های ۹ تا ۱۱:** KNN، معیار فاصله، SVM، CART، Random Forest، AdaBoost، Gradient Boosting، XGBoost و Early Stopping.
+- **فصل‌های ۱۲ تا ۱۴:** K-Means، DBSCAN، GMM و EM، PCA و SVD، تشخیص موارد نامعمول، PDP، ICE، Shapley و ارزیابی گروهی.
+- **فصل‌های ۱۵ و ۱۶:** متن فارسی، Time Series، Wine، Schema، Bootstrap، Drift و تصمیم تحویل. [ETA Lab](https://github.com/jozveh-ce/machine-learning/tree/main/projects/eta-lab)، [Persian Tickets](https://github.com/jozveh-ce/machine-learning/tree/main/projects/persian-tickets) و [Digits](https://jozveh-ce.github.io/machine-learning/16-delivery/04-capstone.html#project-lab).
+- **شیوهٔ مطالعه:** ۶۴ درس فارسی با ۱۲۸ مثال، ۶۴ نمودار تعاملی، ۶۴ تمرین دارای Test، ۱۶ کارگاه و ۱۶ آزمون فصل. MicroPython برای تمرین‌های کوچک، JupyterLab برای اجرای کامل Libraryها. Python مقدماتی پیش‌نیاز؛ نیازی به GPU نیست.
+- **ارتباط دانشگاهی:** درس Machine Learning با تأکید بر ML کلاسیک، ارزیابی، تفسیر و تحویل محدود. شبکه‌های عصبی و استقرار در مقیاس تولید مسیرهای مستقلی دارند.
 
-| منبع | نوع | مجوز |
+| منبع | نقش | نحوهٔ استفاده |
 |---|---|---|
-| [ML for Beginners](https://github.com/microsoft/ML-For-Beginners) (Microsoft) | دوره | 🟢 MIT |
-| [راهنمای scikit-learn](https://scikit-learn.org/stable/user_guide.html) | مستندات | 🟢 BSD-3 |
-| [ISLP](https://www.statlearning.com/) | کتاب | 🔴 رایگان برای مطالعه |
+| [ISLP، نسخهٔ Python](https://www.statlearning.com/) | مرجع اصلی آماری | لینک ناشر و نویسندگان؛ بدون بازنشر کتاب |
+| [Hands-On Machine Learning، ویرایش سوم](https://github.com/ageron/handson-ml3) | طراحی Workflow و تمرین عملی | ارجاع به فصل‌ها و Repo رسمی |
+| [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) و [XGBoost](https://xgboost.readthedocs.io/en/stable/) | قرارداد Libraryها | ارجاع به مستندات رسمی |
+| [جدول فصل و منبع هر درس](https://github.com/jozveh-ce/machine-learning/blob/main/SOURCES.md) | مطالعهٔ تکمیلی | تفکیک داده، منابع و مجوزها |
 
 ### ۱۷ · Deep Learning (`deep-learning`)
 
